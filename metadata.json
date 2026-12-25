@@ -1,0 +1,6 @@
+{
+  "name": "Pagbilao Geographic Explorer",
+  "description": "Real-world 3D geographic explorer for Pagbilao, Quezon, Philippines using PSA barangay boundaries, Copernicus DEM 30m elevation, OpenStreetMap waterways, and WGS 84 / UTM Zone 51N coordinates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

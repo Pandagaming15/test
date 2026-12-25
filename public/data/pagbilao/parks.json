@@ -1,0 +1,291 @@
+[
+  {
+    "id": "park_pagbilao_municipal_plaza",
+    "osmId": 0,
+    "name": "Pagbilao Municipal Park & Plaza",
+    "kind": "municipal_plaza",
+    "barangay": "Barangay 5 Santa Catalina (Pob.)",
+    "centerXZ": [
+      -4393.03,
+      -238.88
+    ],
+    "wgs": [
+      13.97182,
+      121.68652
+    ],
+    "chunkKey": "-9_-1",
+    "hasMonument": true,
+    "monumentName": "Dakilang Kawal Monument",
+    "confidence": "supported",
+    "source": "Official Pagbilao Tourism Portal (Immovable.html) + civic courtyard between OSM way/910034071 & way/682196772",
+    "notes": "Restored central town park & plaza missing from OSM leisure=park tags; footprint estimated between Municipal Building and St. Catherine Parish.",
+    "polygonXZ": [
+      [
+        -4417.03,
+        -259.88
+      ],
+      [
+        -4369.03,
+        -259.88
+      ],
+      [
+        -4369.03,
+        -217.88
+      ],
+      [
+        -4417.03,
+        -217.88
+      ]
+    ]
+  },
+  {
+    "id": "park_osm_252108309",
+    "osmId": 252108309,
+    "name": "Neighborhood Park",
+    "kind": "park",
+    "barangay": "Alupaye",
+    "centerXZ": [
+      -8077.59,
+      1100.65
+    ],
+    "wgs": [
+      13.959553,
+      121.652524
+    ],
+    "chunkKey": "-17_2",
+    "hasMonument": false,
+    "monumentName": null,
+    "confidence": "verified",
+    "source": "OpenStreetMap way/252108309 (leisure=park)",
+    "notes": "Verified OSM park area.",
+    "polygonXZ": [
+      [
+        -8034.91,
+        1069.41
+      ],
+      [
+        -8057.86,
+        1079.64
+      ],
+      [
+        -8077.62,
+        1088.75
+      ],
+      [
+        -8115.94,
+        1101.77
+      ],
+      [
+        -8102.65,
+        1109.62
+      ],
+      [
+        -8094.31,
+        1118.6
+      ],
+      [
+        -8091.16,
+        1127.83
+      ],
+      [
+        -8090.36,
+        1139.06
+      ],
+      [
+        -8033.47,
+        1071.14
+      ]
+    ]
+  },
+  {
+    "id": "park_osm_603754001",
+    "osmId": 603754001,
+    "name": "Barangay Sports Court",
+    "kind": "sports_court",
+    "barangay": "Ikirin",
+    "centerXZ": [
+      -3898.82,
+      -1062.78
+    ],
+    "wgs": [
+      13.979307,
+      121.691026
+    ],
+    "chunkKey": "-8_-3",
+    "hasMonument": false,
+    "monumentName": null,
+    "confidence": "verified",
+    "source": "OpenStreetMap way/603754001 (leisure=pitch)",
+    "notes": "Verified OSM pitch area.",
+    "polygonXZ": [
+      [
+        -3913.04,
+        -1070.89
+      ],
+      [
+        -3898.96,
+        -1079.07
+      ],
+      [
+        -3884.61,
+        -1054.66
+      ],
+      [
+        -3898.69,
+        -1046.48
+      ]
+    ]
+  },
+  {
+    "id": "park_osm_675406660",
+    "osmId": 675406660,
+    "name": "Peninsula Park",
+    "kind": "park",
+    "barangay": "Bukal",
+    "centerXZ": [
+      -6470.78,
+      -154.22
+    ],
+    "wgs": [
+      13.970892,
+      121.667256
+    ],
+    "chunkKey": "-13_-1",
+    "hasMonument": false,
+    "monumentName": null,
+    "confidence": "verified",
+    "source": "OpenStreetMap way/675406660 (leisure=park)",
+    "notes": "Opening hours: 24/7",
+    "polygonXZ": [
+      [
+        -6486.34,
+        -128.83
+      ],
+      [
+        -6469.81,
+        -200.89
+      ],
+      [
+        -6456.2,
+        -132.93
+      ]
+    ]
+  },
+  {
+    "id": "park_osm_704220745",
+    "osmId": 704220745,
+    "name": "Barangay Sports Court",
+    "kind": "sports_court",
+    "barangay": "Talipan",
+    "centerXZ": [
+      -8028.29,
+      972.8
+    ],
+    "wgs": [
+      13.960695,
+      121.652913
+    ],
+    "chunkKey": "-17_1",
+    "hasMonument": false,
+    "monumentName": null,
+    "confidence": "verified",
+    "source": "OpenStreetMap way/704220745 (leisure=pitch)",
+    "notes": "Verified OSM pitch area.",
+    "polygonXZ": [
+      [
+        -8039.66,
+        965.77
+      ],
+      [
+        -8028.63,
+        959.49
+      ],
+      [
+        -8016.92,
+        979.84
+      ],
+      [
+        -8027.94,
+        986.11
+      ]
+    ]
+  },
+  {
+    "id": "park_osm_973551748",
+    "osmId": 973551748,
+    "name": "Barangay Sports Court",
+    "kind": "sports_court",
+    "barangay": "Silangan Malicboy",
+    "centerXZ": [
+      7831.57,
+      -1142.81
+    ],
+    "wgs": [
+      13.980604,
+      121.799621
+    ],
+    "chunkKey": "15_-3",
+    "hasMonument": false,
+    "monumentName": null,
+    "confidence": "verified",
+    "source": "OpenStreetMap way/973551748 (leisure=pitch)",
+    "notes": "Verified OSM pitch area.",
+    "polygonXZ": [
+      [
+        7823.26,
+        -1158.08
+      ],
+      [
+        7840.9,
+        -1157.48
+      ],
+      [
+        7839.88,
+        -1127.54
+      ],
+      [
+        7822.23,
+        -1128.14
+      ]
+    ]
+  },
+  {
+    "id": "park_osm_983605453",
+    "osmId": 983605453,
+    "name": "Barangay Sports Court",
+    "kind": "sports_court",
+    "barangay": "Binahaan",
+    "centerXZ": [
+      3866.18,
+      -2459.7
+    ],
+    "wgs": [
+      13.992279,
+      121.762846
+    ],
+    "chunkKey": "7_-5",
+    "hasMonument": false,
+    "monumentName": null,
+    "confidence": "verified",
+    "source": "OpenStreetMap way/983605453 (leisure=pitch)",
+    "notes": "Verified OSM pitch area.",
+    "polygonXZ": [
+      [
+        3855.57,
+        -2449.74
+      ],
+      [
+        3864.06,
+        -2474.04
+      ],
+      [
+        3876.79,
+        -2469.66
+      ],
+      [
+        3868.3,
+        -2445.36
+      ]
+    ]
+  }
+]

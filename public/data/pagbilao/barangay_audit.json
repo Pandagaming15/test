@@ -1,0 +1,627 @@
+[
+  {
+    "name": "Alupaye",
+    "psgc": "0405630001",
+    "areaKm2": 7.883,
+    "centerXZ": [
+      -6231.6,
+      2389.6
+    ],
+    "boundaryVerified": true,
+    "osmRoads": 41,
+    "osmBuildings": 27,
+    "estimatedInfillBuildings": 0,
+    "landmarks": 2,
+    "parksAndCourts": 1,
+    "bridges": 5,
+    "waterways": 20,
+    "electricalDetail": "Not yet mapped",
+    "vegetation": "Biome instanced flora",
+    "status": "Partial Coverage",
+    "missingData": []
+  },
+  {
+    "name": "Añato",
+    "psgc": "0405630002",
+    "areaKm2": 3.313,
+    "centerXZ": [
+      -7378.3,
+      -3905.9
+    ],
+    "boundaryVerified": true,
+    "osmRoads": 3,
+    "osmBuildings": 0,
+    "estimatedInfillBuildings": 0,
+    "landmarks": 0,
+    "parksAndCourts": 0,
+    "bridges": 0,
+    "waterways": 2,
+    "electricalDetail": "Not yet mapped",
+    "vegetation": "Biome instanced flora",
+    "status": "Needs Digitization",
+    "missingData": [
+      "No OSM building footprints",
+      "Sparse OSM road segments",
+      "No named landmark records",
+      "No mapped park/court polygons"
+    ]
+  },
+  {
+    "name": "Antipolo",
+    "psgc": "0405630003",
+    "areaKm2": 2.991,
+    "centerXZ": [
+      -5953.7,
+      -2132.4
+    ],
+    "boundaryVerified": true,
+    "osmRoads": 6,
+    "osmBuildings": 16,
+    "estimatedInfillBuildings": 0,
+    "landmarks": 1,
+    "parksAndCourts": 0,
+    "bridges": 1,
+    "waterways": 2,
+    "electricalDetail": "Not yet mapped",
+    "vegetation": "Biome instanced flora",
+    "status": "Partial Coverage",
+    "missingData": [
+      "Sparse OSM road segments",
+      "No mapped park/court polygons"
+    ]
+  },
+  {
+    "name": "Bantigue",
+    "psgc": "0405630004",
+    "areaKm2": 3.857,
+    "centerXZ": [
+      -3619,
+      3999.1
+    ],
+    "boundaryVerified": true,
+    "osmRoads": 21,
+    "osmBuildings": 0,
+    "estimatedInfillBuildings": 0,
+    "landmarks": 2,
+    "parksAndCourts": 0,
+    "bridges": 0,
+    "waterways": 3,
+    "electricalDetail": "Not yet mapped",
+    "vegetation": "Biome instanced flora",
+    "status": "Needs Digitization",
+    "missingData": [
+      "No OSM building footprints",
+      "No mapped park/court polygons"
+    ]
+  },
+  {
+    "name": "Barangay 1 Castillo (Pob.)",
+    "psgc": "0405630019",
+    "areaKm2": 0.116,
+    "centerXZ": [
+      -4740.3,
+      -180.2
+    ],
+    "boundaryVerified": true,
+    "osmRoads": 25,
+    "osmBuildings": 330,
+    "estimatedInfillBuildings": 0,
+    "landmarks": 2,
+    "parksAndCourts": 0,
+    "bridges": 0,
+    "waterways": 2,
+    "electricalDetail": "Not yet mapped",
+    "vegetation": "Biome instanced flora",
+    "status": "High OSM Coverage",
+    "missingData": [
+      "No mapped park/court polygons"
+    ]
+  },
+  {
+    "name": "Barangay 2 Daungan (Pob.)",
+    "psgc": "0405630020",
+    "areaKm2": 0.139,
+    "centerXZ": [
+      -4118.3,
+      241.6
+    ],
+    "boundaryVerified": true,
+    "osmRoads": 6,
+    "osmBuildings": 0,
+    "estimatedInfillBuildings": 30,
+    "landmarks": 1,
+    "parksAndCourts": 0,
+    "bridges": 0,
+    "waterways": 2,
+    "electricalDetail": "Estimated poles & wires",
+    "vegetation": "Biome instanced flora",
+    "status": "Reconstructed (Estimated Infill)",
+    "missingData": [
+      "OSM building footprints=0 (reconstructed via residential infill)",
+      "Sparse OSM road segments",
+      "No mapped park/court polygons"
+    ]
+  },
+  {
+    "name": "Barangay 3 Del Carmen (Pob.)",
+    "psgc": "0405630021",
+    "areaKm2": 0.234,
+    "centerXZ": [
+      -4501,
+      164
+    ],
+    "boundaryVerified": true,
+    "osmRoads": 27,
+    "osmBuildings": 140,
+    "estimatedInfillBuildings": 0,
+    "landmarks": 3,
+    "parksAndCourts": 0,
+    "bridges": 0,
+    "waterways": 0,
+    "electricalDetail": "Not yet mapped",
+    "vegetation": "Biome instanced flora",
+    "status": "High OSM Coverage",
+    "missingData": [
+      "No mapped park/court polygons"
+    ]
+  },
+  {
+    "name": "Barangay 4 Parang (Pob.)",
+    "psgc": "0405630022",
+    "areaKm2": 0.147,
+    "centerXZ": [
+      -3993.9,
+      -232.2
+    ],
+    "boundaryVerified": true,
+    "osmRoads": 18,
+    "osmBuildings": 246,
+    "estimatedInfillBuildings": 0,
+    "landmarks": 1,
+    "parksAndCourts": 0,
+    "bridges": 0,
+    "waterways": 1,
+    "electricalDetail": "Not yet mapped",
+    "vegetation": "Biome instanced flora",
+    "status": "High OSM Coverage",
+    "missingData": [
+      "No mapped park/court polygons"
+    ]
+  },
+  {
+    "name": "Barangay 5 Santa Catalina (Pob.)",
+    "psgc": "0405630023",
+    "areaKm2": 0.093,
+    "centerXZ": [
+      -4348.4,
+      -133.2
+    ],
+    "boundaryVerified": true,
+    "osmRoads": 36,
+    "osmBuildings": 181,
+    "estimatedInfillBuildings": 0,
+    "landmarks": 11,
+    "parksAndCourts": 1,
+    "bridges": 0,
+    "waterways": 0,
+    "electricalDetail": "Not yet mapped",
+    "vegetation": "Biome instanced flora",
+    "status": "High OSM Coverage",
+    "missingData": []
+  },
+  {
+    "name": "Barangay 6 Tambak (Pob.)",
+    "psgc": "0405630024",
+    "areaKm2": 0.074,
+    "centerXZ": [
+      -4116,
+      -417.4
+    ],
+    "boundaryVerified": true,
+    "osmRoads": 11,
+    "osmBuildings": 218,
+    "estimatedInfillBuildings": 0,
+    "landmarks": 2,
+    "parksAndCourts": 0,
+    "bridges": 0,
+    "waterways": 3,
+    "electricalDetail": "Not yet mapped",
+    "vegetation": "Biome instanced flora",
+    "status": "High OSM Coverage",
+    "missingData": [
+      "No mapped park/court polygons"
+    ]
+  },
+  {
+    "name": "Bigo",
+    "psgc": "0405630005",
+    "areaKm2": 5.87,
+    "centerXZ": [
+      -8368.1,
+      -2070.4
+    ],
+    "boundaryVerified": true,
+    "osmRoads": 12,
+    "osmBuildings": 13,
+    "estimatedInfillBuildings": 0,
+    "landmarks": 2,
+    "parksAndCourts": 0,
+    "bridges": 1,
+    "waterways": 4,
+    "electricalDetail": "Not yet mapped",
+    "vegetation": "Biome instanced flora",
+    "status": "Needs Digitization",
+    "missingData": [
+      "No mapped park/court polygons"
+    ]
+  },
+  {
+    "name": "Binahaan",
+    "psgc": "0405630006",
+    "areaKm2": 24.905,
+    "centerXZ": [
+      3094.3,
+      -4047.6
+    ],
+    "boundaryVerified": true,
+    "osmRoads": 43,
+    "osmBuildings": 3,
+    "estimatedInfillBuildings": 0,
+    "landmarks": 2,
+    "parksAndCourts": 1,
+    "bridges": 3,
+    "waterways": 9,
+    "electricalDetail": "Not yet mapped",
+    "vegetation": "Biome instanced flora",
+    "status": "Partial Coverage",
+    "missingData": []
+  },
+  {
+    "name": "Bukal",
+    "psgc": "0405630007",
+    "areaKm2": 2.35,
+    "centerXZ": [
+      -6207,
+      -646.5
+    ],
+    "boundaryVerified": true,
+    "osmRoads": 232,
+    "osmBuildings": 554,
+    "estimatedInfillBuildings": 0,
+    "landmarks": 4,
+    "parksAndCourts": 1,
+    "bridges": 2,
+    "waterways": 13,
+    "electricalDetail": "Not yet mapped",
+    "vegetation": "Biome instanced flora",
+    "status": "High OSM Coverage",
+    "missingData": []
+  },
+  {
+    "name": "Ibabang Bagumbungan",
+    "psgc": "0405630008",
+    "areaKm2": 5.401,
+    "centerXZ": [
+      -3197.4,
+      -3922.3
+    ],
+    "boundaryVerified": true,
+    "osmRoads": 6,
+    "osmBuildings": 1,
+    "estimatedInfillBuildings": 0,
+    "landmarks": 0,
+    "parksAndCourts": 0,
+    "bridges": 0,
+    "waterways": 4,
+    "electricalDetail": "Not yet mapped",
+    "vegetation": "Biome instanced flora",
+    "status": "Needs Digitization",
+    "missingData": [
+      "Sparse OSM road segments",
+      "No named landmark records",
+      "No mapped park/court polygons"
+    ]
+  },
+  {
+    "name": "Ibabang Palsabangon",
+    "psgc": "0405630009",
+    "areaKm2": 9.645,
+    "centerXZ": [
+      190.1,
+      -1103.6
+    ],
+    "boundaryVerified": true,
+    "osmRoads": 17,
+    "osmBuildings": 451,
+    "estimatedInfillBuildings": 0,
+    "landmarks": 4,
+    "parksAndCourts": 0,
+    "bridges": 5,
+    "waterways": 11,
+    "electricalDetail": "Not yet mapped",
+    "vegetation": "Biome instanced flora",
+    "status": "High OSM Coverage",
+    "missingData": [
+      "No mapped park/court polygons"
+    ]
+  },
+  {
+    "name": "Ibabang Polo",
+    "psgc": "0405630010",
+    "areaKm2": 13.331,
+    "centerXZ": [
+      3519.1,
+      7028.2
+    ],
+    "boundaryVerified": true,
+    "osmRoads": 21,
+    "osmBuildings": 0,
+    "estimatedInfillBuildings": 0,
+    "landmarks": 3,
+    "parksAndCourts": 0,
+    "bridges": 1,
+    "waterways": 4,
+    "electricalDetail": "Not yet mapped",
+    "vegetation": "Biome instanced flora",
+    "status": "Partial Coverage",
+    "missingData": [
+      "No OSM building footprints",
+      "No mapped park/court polygons"
+    ]
+  },
+  {
+    "name": "Ikirin",
+    "psgc": "0405630011",
+    "areaKm2": 3.506,
+    "centerXZ": [
+      -3192.3,
+      -1820.7
+    ],
+    "boundaryVerified": true,
+    "osmRoads": 36,
+    "osmBuildings": 14,
+    "estimatedInfillBuildings": 0,
+    "landmarks": 2,
+    "parksAndCourts": 1,
+    "bridges": 5,
+    "waterways": 3,
+    "electricalDetail": "Not yet mapped",
+    "vegetation": "Biome instanced flora",
+    "status": "Partial Coverage",
+    "missingData": []
+  },
+  {
+    "name": "Ilayang Bagumbungan",
+    "psgc": "0405630012",
+    "areaKm2": 6.675,
+    "centerXZ": [
+      -3541.8,
+      -6124.5
+    ],
+    "boundaryVerified": true,
+    "osmRoads": 3,
+    "osmBuildings": 0,
+    "estimatedInfillBuildings": 0,
+    "landmarks": 1,
+    "parksAndCourts": 0,
+    "bridges": 0,
+    "waterways": 4,
+    "electricalDetail": "Not yet mapped",
+    "vegetation": "Biome instanced flora",
+    "status": "Needs Digitization",
+    "missingData": [
+      "No OSM building footprints",
+      "Sparse OSM road segments",
+      "No mapped park/court polygons"
+    ]
+  },
+  {
+    "name": "Ilayang Palsabangon",
+    "psgc": "0405630013",
+    "areaKm2": 23.852,
+    "centerXZ": [
+      -311,
+      -5673.1
+    ],
+    "boundaryVerified": true,
+    "osmRoads": 5,
+    "osmBuildings": 20,
+    "estimatedInfillBuildings": 0,
+    "landmarks": 0,
+    "parksAndCourts": 0,
+    "bridges": 1,
+    "waterways": 10,
+    "electricalDetail": "Not yet mapped",
+    "vegetation": "Biome instanced flora",
+    "status": "Partial Coverage",
+    "missingData": [
+      "Sparse OSM road segments",
+      "No named landmark records",
+      "No mapped park/court polygons"
+    ]
+  },
+  {
+    "name": "Ilayang Polo",
+    "psgc": "0405630014",
+    "areaKm2": 8.964,
+    "centerXZ": [
+      4634,
+      4408.1
+    ],
+    "boundaryVerified": true,
+    "osmRoads": 9,
+    "osmBuildings": 0,
+    "estimatedInfillBuildings": 0,
+    "landmarks": 1,
+    "parksAndCourts": 0,
+    "bridges": 1,
+    "waterways": 3,
+    "electricalDetail": "Not yet mapped",
+    "vegetation": "Biome instanced flora",
+    "status": "Needs Digitization",
+    "missingData": [
+      "No OSM building footprints",
+      "No mapped park/court polygons"
+    ]
+  },
+  {
+    "name": "Kanluran Malicboy",
+    "psgc": "0405630015",
+    "areaKm2": 11.876,
+    "centerXZ": [
+      5520.4,
+      761.8
+    ],
+    "boundaryVerified": true,
+    "osmRoads": 36,
+    "osmBuildings": 0,
+    "estimatedInfillBuildings": 0,
+    "landmarks": 2,
+    "parksAndCourts": 0,
+    "bridges": 2,
+    "waterways": 15,
+    "electricalDetail": "Not yet mapped",
+    "vegetation": "Biome instanced flora",
+    "status": "Partial Coverage",
+    "missingData": [
+      "No OSM building footprints",
+      "No mapped park/court polygons"
+    ]
+  },
+  {
+    "name": "Mapagong",
+    "psgc": "0405630016",
+    "areaKm2": 4.569,
+    "centerXZ": [
+      -5209.1,
+      1087.4
+    ],
+    "boundaryVerified": true,
+    "osmRoads": 63,
+    "osmBuildings": 133,
+    "estimatedInfillBuildings": 0,
+    "landmarks": 9,
+    "parksAndCourts": 0,
+    "bridges": 0,
+    "waterways": 7,
+    "electricalDetail": "Not yet mapped",
+    "vegetation": "Biome instanced flora",
+    "status": "High OSM Coverage",
+    "missingData": [
+      "No mapped park/court polygons"
+    ]
+  },
+  {
+    "name": "Mayhay",
+    "psgc": "0405630017",
+    "areaKm2": 1.623,
+    "centerXZ": [
+      -4804.7,
+      -1058.1
+    ],
+    "boundaryVerified": true,
+    "osmRoads": 77,
+    "osmBuildings": 41,
+    "estimatedInfillBuildings": 0,
+    "landmarks": 3,
+    "parksAndCourts": 0,
+    "bridges": 3,
+    "waterways": 6,
+    "electricalDetail": "Not yet mapped",
+    "vegetation": "Biome instanced flora",
+    "status": "Partial Coverage",
+    "missingData": [
+      "No mapped park/court polygons"
+    ]
+  },
+  {
+    "name": "Pinagbayanan",
+    "psgc": "0405630018",
+    "areaKm2": 4.844,
+    "centerXZ": [
+      -2911.8,
+      -55.2
+    ],
+    "boundaryVerified": true,
+    "osmRoads": 58,
+    "osmBuildings": 24,
+    "estimatedInfillBuildings": 0,
+    "landmarks": 4,
+    "parksAndCourts": 0,
+    "bridges": 2,
+    "waterways": 3,
+    "electricalDetail": "Not yet mapped",
+    "vegetation": "Biome instanced flora",
+    "status": "Partial Coverage",
+    "missingData": [
+      "No mapped park/court polygons"
+    ]
+  },
+  {
+    "name": "Silangan Malicboy",
+    "psgc": "0405630025",
+    "areaKm2": 18.935,
+    "centerXZ": [
+      6975.4,
+      -1969.4
+    ],
+    "boundaryVerified": true,
+    "osmRoads": 54,
+    "osmBuildings": 3,
+    "estimatedInfillBuildings": 0,
+    "landmarks": 14,
+    "parksAndCourts": 1,
+    "bridges": 6,
+    "waterways": 18,
+    "electricalDetail": "Not yet mapped",
+    "vegetation": "Biome instanced flora",
+    "status": "Partial Coverage",
+    "missingData": []
+  },
+  {
+    "name": "Talipan",
+    "psgc": "0405630026",
+    "areaKm2": 2.914,
+    "centerXZ": [
+      -7776.1,
+      -201.8
+    ],
+    "boundaryVerified": true,
+    "osmRoads": 58,
+    "osmBuildings": 68,
+    "estimatedInfillBuildings": 0,
+    "landmarks": 4,
+    "parksAndCourts": 1,
+    "bridges": 2,
+    "waterways": 3,
+    "electricalDetail": "Not yet mapped",
+    "vegetation": "Biome instanced flora",
+    "status": "Partial Coverage",
+    "missingData": []
+  },
+  {
+    "name": "Tukalan",
+    "psgc": "0405630027",
+    "areaKm2": 7.055,
+    "centerXZ": [
+      -5603.4,
+      -4224.3
+    ],
+    "boundaryVerified": true,
+    "osmRoads": 6,
+    "osmBuildings": 0,
+    "estimatedInfillBuildings": 0,
+    "landmarks": 1,
+    "parksAndCourts": 0,
+    "bridges": 2,
+    "waterways": 6,
+    "electricalDetail": "Not yet mapped",
+    "vegetation": "Biome instanced flora",
+    "status": "Needs Digitization",
+    "missingData": [
+      "No OSM building footprints",
+      "Sparse OSM road segments",
+      "No mapped park/court polygons"
+    ]
+  }
+]

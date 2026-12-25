@@ -1,0 +1,1430 @@
+[
+  {
+    "id": "br_road_31999797",
+    "osmId": 31999797,
+    "name": "Mayao Bridge",
+    "kind": "road_bridge",
+    "style": "concrete_beam",
+    "barangay": "Alupaye",
+    "widthM": 7,
+    "lengthM": 18.5,
+    "surface": "asphalt",
+    "centerXZ": [
+      -8400.4,
+      1452.99
+    ],
+    "ptsXZ": [
+      [
+        -8385.88,
+        1441.57
+      ],
+      [
+        -8400.4,
+        1452.99
+      ]
+    ],
+    "chunkKey": "-17_2",
+    "waterwayName": "Dumacaa River",
+    "waterwayDistM": 11.4,
+    "historicalStatus": "active",
+    "confidence": "verified",
+    "description": "OSM-mapped national road bridge (18 m long, 7.0 m wide).",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/31999797"
+    ]
+  },
+  {
+    "id": "br_road_149725346",
+    "osmId": 149725346,
+    "name": "Mayao Bridge",
+    "kind": "road_bridge",
+    "style": "concrete_beam",
+    "barangay": "Talipan",
+    "widthM": 21,
+    "lengthM": 39,
+    "surface": "asphalt",
+    "centerXZ": [
+      -8250.99,
+      1127.83
+    ],
+    "ptsXZ": [
+      [
+        -8289.93,
+        1130.21
+      ],
+      [
+        -8250.99,
+        1127.83
+      ]
+    ],
+    "chunkKey": "-17_2",
+    "waterwayName": "waterway",
+    "waterwayDistM": 23.9,
+    "historicalStatus": "active",
+    "confidence": "verified",
+    "description": "OSM-mapped national road bridge (39 m long, 21.0 m wide, asphalt).",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/149725346"
+    ]
+  },
+  {
+    "id": "br_road_150619171",
+    "osmId": 150619171,
+    "name": "Tambak Bridge",
+    "kind": "road_bridge",
+    "style": "concrete_beam",
+    "barangay": "Ikirin",
+    "widthM": 13.4,
+    "lengthM": 29.4,
+    "surface": "asphalt",
+    "centerXZ": [
+      -3894.63,
+      -529.35
+    ],
+    "ptsXZ": [
+      [
+        -3910.35,
+        -504.48
+      ],
+      [
+        -3894.63,
+        -529.35
+      ]
+    ],
+    "chunkKey": "-8_-2",
+    "waterwayName": "Pagbilao River",
+    "waterwayDistM": 18.2,
+    "historicalStatus": "active",
+    "confidence": "verified",
+    "description": "OSM-mapped national road bridge (29 m long, 13.4 m wide, asphalt).",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/150619171"
+    ]
+  },
+  {
+    "id": "br_road_150619182",
+    "osmId": 150619182,
+    "name": "Unnamed municipal Bridge",
+    "kind": "road_bridge",
+    "style": "concrete_beam",
+    "barangay": "Pinagbayanan",
+    "widthM": 6.5,
+    "lengthM": 57,
+    "surface": "concrete",
+    "centerXZ": [
+      -4060.88,
+      341.88
+    ],
+    "ptsXZ": [
+      [
+        -4085.35,
+        290.4
+      ],
+      [
+        -4060.88,
+        341.88
+      ]
+    ],
+    "chunkKey": "-9_0",
+    "waterwayName": "Pagbilao River",
+    "waterwayDistM": 28.5,
+    "historicalStatus": "active",
+    "confidence": "supported",
+    "description": "OSM-mapped municipal road bridge (57 m long, 6.5 m wide).",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/150619182"
+    ]
+  },
+  {
+    "id": "br_road_157966508",
+    "osmId": 157966508,
+    "name": "Gomez Street",
+    "kind": "road_bridge",
+    "style": "concrete_beam",
+    "barangay": "Mayhay",
+    "widthM": 7,
+    "lengthM": 13,
+    "surface": "concrete",
+    "centerXZ": [
+      -4201.4,
+      -517.66
+    ],
+    "ptsXZ": [
+      [
+        -4202.91,
+        -504.7
+      ],
+      [
+        -4201.4,
+        -517.66
+      ]
+    ],
+    "chunkKey": "-9_-2",
+    "waterwayName": "waterway",
+    "waterwayDistM": 8,
+    "historicalStatus": "active",
+    "confidence": "verified",
+    "description": "OSM-mapped municipal road bridge (13 m long, 7.0 m wide, concrete).",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/157966508"
+    ]
+  },
+  {
+    "id": "br_road_165980077",
+    "osmId": 165980077,
+    "name": "Unnamed barangay Bridge",
+    "kind": "road_bridge",
+    "style": "concrete_beam",
+    "barangay": "Talipan",
+    "widthM": 4,
+    "lengthM": 27.8,
+    "surface": "concrete",
+    "centerXZ": [
+      -8057.07,
+      194.03
+    ],
+    "ptsXZ": [
+      [
+        -8071.25,
+        217.95
+      ],
+      [
+        -8057.07,
+        194.03
+      ]
+    ],
+    "chunkKey": "-17_0",
+    "waterwayName": "waterway",
+    "waterwayDistM": 6.1,
+    "historicalStatus": "active",
+    "confidence": "supported",
+    "description": "OSM-mapped barangay road bridge (28 m long, 4.0 m wide).",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/165980077"
+    ]
+  },
+  {
+    "id": "br_road_228098212",
+    "osmId": 228098212,
+    "name": "Alcala Bridge",
+    "kind": "road_bridge",
+    "style": "concrete_beam",
+    "barangay": "Silangan Malicboy",
+    "widthM": 7,
+    "lengthM": 31.4,
+    "surface": "asphalt",
+    "centerXZ": [
+      8009.61,
+      -968.05
+    ],
+    "ptsXZ": [
+      [
+        7979.67,
+        -977.38
+      ],
+      [
+        8009.61,
+        -968.05
+      ]
+    ],
+    "chunkKey": "16_-2",
+    "waterwayName": "waterway",
+    "waterwayDistM": 11.8,
+    "historicalStatus": "active",
+    "confidence": "verified",
+    "description": "OSM-mapped national road bridge (31 m long, 7.0 m wide, asphalt).",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/228098212"
+    ]
+  },
+  {
+    "id": "br_road_232552075",
+    "osmId": 232552075,
+    "name": "Palsabangon Bridge",
+    "kind": "road_bridge",
+    "style": "concrete_girder",
+    "barangay": "Ibabang Palsabangon",
+    "widthM": 14,
+    "lengthM": 59.9,
+    "surface": "asphalt",
+    "centerXZ": [
+      -61.66,
+      -1927.89
+    ],
+    "ptsXZ": [
+      [
+        -113.43,
+        -1897.76
+      ],
+      [
+        -61.66,
+        -1927.89
+      ]
+    ],
+    "chunkKey": "-1_-4",
+    "waterwayName": "Palsabangon River",
+    "waterwayDistM": 33.5,
+    "historicalStatus": "wwii_rebuilt_1998",
+    "confidence": "verified",
+    "description": "60 m girder-type concrete & steel bridge along Maharlika Highway (AH26). Originally timber (traviesa) during WWII, reinforced 1998.",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/232552075"
+    ]
+  },
+  {
+    "id": "br_road_243022490",
+    "osmId": 243022490,
+    "name": "Unnamed provincial Bridge",
+    "kind": "road_bridge",
+    "style": "concrete_beam",
+    "barangay": "Ilayang Polo",
+    "widthM": 7,
+    "lengthM": 163.7,
+    "surface": "concrete",
+    "centerXZ": [
+      6583.26,
+      3492.93
+    ],
+    "ptsXZ": [
+      [
+        6552.38,
+        3332.19
+      ],
+      [
+        6583.26,
+        3492.93
+      ]
+    ],
+    "chunkKey": "13_6",
+    "waterwayName": null,
+    "waterwayDistM": 1103.5,
+    "historicalStatus": "active",
+    "confidence": "supported",
+    "description": "OSM-mapped provincial road bridge (164 m long, 7.0 m wide, concrete).",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/243022490"
+    ]
+  },
+  {
+    "id": "br_road_243027583",
+    "osmId": 243027583,
+    "name": "Unnamed barangay Bridge",
+    "kind": "road_bridge",
+    "style": "concrete_beam",
+    "barangay": "Alupaye",
+    "widthM": 4,
+    "lengthM": 10.7,
+    "surface": "concrete",
+    "centerXZ": [
+      -5608.69,
+      3184.8
+    ],
+    "ptsXZ": [
+      [
+        -5600.79,
+        3192.05
+      ],
+      [
+        -5608.69,
+        3184.8
+      ]
+    ],
+    "chunkKey": "-12_6",
+    "waterwayName": "waterway",
+    "waterwayDistM": 6.1,
+    "historicalStatus": "active",
+    "confidence": "supported",
+    "description": "OSM-mapped barangay road bridge (11 m long, 4.0 m wide).",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/243027583"
+    ]
+  },
+  {
+    "id": "br_road_544905002",
+    "osmId": 544905002,
+    "name": "Unnamed barangay Bridge",
+    "kind": "road_bridge",
+    "style": "concrete_beam",
+    "barangay": "Tukalan",
+    "widthM": 4,
+    "lengthM": 15,
+    "surface": "concrete",
+    "centerXZ": [
+      -5625.48,
+      -3210.47
+    ],
+    "ptsXZ": [
+      [
+        -5638.15,
+        -3202.45
+      ],
+      [
+        -5625.48,
+        -3210.47
+      ]
+    ],
+    "chunkKey": "-12_-7",
+    "waterwayName": "waterway",
+    "waterwayDistM": 7.6,
+    "historicalStatus": "active",
+    "confidence": "supported",
+    "description": "OSM-mapped barangay road bridge (15 m long, 4.0 m wide).",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/544905002"
+    ]
+  },
+  {
+    "id": "br_road_572807551",
+    "osmId": 572807551,
+    "name": "Old Zigzag Road",
+    "kind": "road_bridge",
+    "style": "concrete_beam",
+    "barangay": "Silangan Malicboy",
+    "widthM": 7,
+    "lengthM": 16,
+    "surface": "asphalt",
+    "centerXZ": [
+      8389.21,
+      -1269.48
+    ],
+    "ptsXZ": [
+      [
+        8373.23,
+        -1270.72
+      ],
+      [
+        8389.21,
+        -1269.48
+      ]
+    ],
+    "chunkKey": "16_-3",
+    "waterwayName": "waterway",
+    "waterwayDistM": 7.7,
+    "historicalStatus": "active",
+    "confidence": "verified",
+    "description": "OSM-mapped national road bridge (16 m long, 7.0 m wide).",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/572807551"
+    ]
+  },
+  {
+    "id": "br_road_572818383",
+    "osmId": 572818383,
+    "name": "Malicboy Bridge",
+    "kind": "road_bridge",
+    "style": "concrete_beam",
+    "barangay": "Silangan Malicboy",
+    "widthM": 13.4,
+    "lengthM": 31.9,
+    "surface": "asphalt",
+    "centerXZ": [
+      5398.46,
+      -2050.49
+    ],
+    "ptsXZ": [
+      [
+        5373.96,
+        -2070.97
+      ],
+      [
+        5398.46,
+        -2050.49
+      ]
+    ],
+    "chunkKey": "10_-5",
+    "waterwayName": "waterway",
+    "waterwayDistM": 16.7,
+    "historicalStatus": "active",
+    "confidence": "verified",
+    "description": "OSM-mapped national road bridge (32 m long, 13.4 m wide, asphalt).",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/572818383"
+    ]
+  },
+  {
+    "id": "br_road_572818440",
+    "osmId": 572818440,
+    "name": "Unnamed barangay Bridge",
+    "kind": "road_bridge",
+    "style": "concrete_beam",
+    "barangay": "Kanluran Malicboy",
+    "widthM": 4,
+    "lengthM": 14.9,
+    "surface": "concrete",
+    "centerXZ": [
+      6480.64,
+      -531.99
+    ],
+    "ptsXZ": [
+      [
+        6480.73,
+        -546.85
+      ],
+      [
+        6480.64,
+        -531.99
+      ]
+    ],
+    "chunkKey": "12_-2",
+    "waterwayName": "waterway",
+    "waterwayDistM": 10,
+    "historicalStatus": "active",
+    "confidence": "supported",
+    "description": "OSM-mapped barangay road bridge (15 m long, 4.0 m wide).",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/572818440"
+    ]
+  },
+  {
+    "id": "br_road_732770594",
+    "osmId": 732770594,
+    "name": "Iringan Bridge",
+    "kind": "road_bridge",
+    "style": "concrete_beam",
+    "barangay": "Binahaan",
+    "widthM": 6.7,
+    "lengthM": 42.5,
+    "surface": "asphalt",
+    "centerXZ": [
+      1662.21,
+      -2345.27
+    ],
+    "ptsXZ": [
+      [
+        1620.84,
+        -2355.06
+      ],
+      [
+        1662.21,
+        -2345.27
+      ]
+    ],
+    "chunkKey": "3_-5",
+    "waterwayName": "waterway",
+    "waterwayDistM": 15.7,
+    "historicalStatus": "active",
+    "confidence": "verified",
+    "description": "OSM-mapped national road bridge (43 m long, 6.7 m wide, asphalt).",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/732770594"
+    ]
+  },
+  {
+    "id": "br_road_750272923",
+    "osmId": 750272923,
+    "name": "Dumagaa Bridge",
+    "kind": "road_bridge",
+    "style": "concrete_beam",
+    "barangay": "Alupaye",
+    "widthM": 7,
+    "lengthM": 20.1,
+    "surface": "concrete",
+    "centerXZ": [
+      -8142.68,
+      1509.62
+    ],
+    "ptsXZ": [
+      [
+        -8139.68,
+        1529.5
+      ],
+      [
+        -8142.68,
+        1509.62
+      ]
+    ],
+    "chunkKey": "-17_3",
+    "waterwayName": "Dumacaa River",
+    "waterwayDistM": 4.1,
+    "historicalStatus": "active",
+    "confidence": "verified",
+    "description": "OSM-mapped provincial road bridge (20 m long, 7.0 m wide).",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/750272923"
+    ]
+  },
+  {
+    "id": "br_road_845251065",
+    "osmId": 845251065,
+    "name": "Irrigation Bridge",
+    "kind": "road_bridge",
+    "style": "concrete_beam",
+    "barangay": "Alupaye",
+    "widthM": 7,
+    "lengthM": 7,
+    "surface": "asphalt",
+    "centerXZ": [
+      -6701.74,
+      193.72
+    ],
+    "ptsXZ": [
+      [
+        -6708.21,
+        196.3
+      ],
+      [
+        -6701.74,
+        193.72
+      ]
+    ],
+    "chunkKey": "-14_0",
+    "waterwayName": "waterway",
+    "waterwayDistM": 3.1,
+    "historicalStatus": "active",
+    "confidence": "verified",
+    "description": "OSM-mapped national road bridge (7 m long, 7.0 m wide, asphalt).",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/845251065"
+    ]
+  },
+  {
+    "id": "br_road_886200437",
+    "osmId": 886200437,
+    "name": "Unnamed provincial Bridge",
+    "kind": "road_bridge",
+    "style": "concrete_beam",
+    "barangay": "Binahaan",
+    "widthM": 8,
+    "lengthM": 28.9,
+    "surface": "concrete",
+    "centerXZ": [
+      3845.76,
+      -1930.42
+    ],
+    "ptsXZ": [
+      [
+        3817.02,
+        -1927.39
+      ],
+      [
+        3845.76,
+        -1930.42
+      ]
+    ],
+    "chunkKey": "7_-4",
+    "waterwayName": "waterway",
+    "waterwayDistM": 14.1,
+    "historicalStatus": "active",
+    "confidence": "supported",
+    "description": "OSM-mapped provincial road bridge (29 m long, 8.0 m wide).",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/886200437"
+    ]
+  },
+  {
+    "id": "br_road_893597207",
+    "osmId": 893597207,
+    "name": "Unnamed residential Bridge",
+    "kind": "road_bridge",
+    "style": "concrete_beam",
+    "barangay": "Bukal",
+    "widthM": 4,
+    "lengthM": 4.2,
+    "surface": "concrete",
+    "centerXZ": [
+      -4969.95,
+      -402.9
+    ],
+    "ptsXZ": [
+      [
+        -4971.06,
+        -398.86
+      ],
+      [
+        -4969.95,
+        -402.9
+      ]
+    ],
+    "chunkKey": "-10_-1",
+    "waterwayName": "waterway",
+    "waterwayDistM": 0.5,
+    "historicalStatus": "active",
+    "confidence": "supported",
+    "description": "OSM-mapped residential road bridge (4 m long, 4.0 m wide).",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/893597207"
+    ]
+  },
+  {
+    "id": "br_road_897032228",
+    "osmId": 897032228,
+    "name": "Pagbilao Bypass Road",
+    "kind": "road_bridge",
+    "style": "concrete_beam",
+    "barangay": "Ikirin",
+    "widthM": 14,
+    "lengthM": 115.2,
+    "surface": "concrete",
+    "centerXZ": [
+      -4238.29,
+      -1369.98
+    ],
+    "ptsXZ": [
+      [
+        -4352.15,
+        -1387.44
+      ],
+      [
+        -4238.29,
+        -1369.98
+      ]
+    ],
+    "chunkKey": "-9_-3",
+    "waterwayName": "Pagbilao River",
+    "waterwayDistM": 29.7,
+    "historicalStatus": "active",
+    "confidence": "verified",
+    "description": "OSM-mapped national road bridge (115 m long, 14.0 m wide, concrete).",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/897032228"
+    ]
+  },
+  {
+    "id": "br_road_902151368",
+    "osmId": 902151368,
+    "name": "Mayhay Bridge",
+    "kind": "road_bridge",
+    "style": "concrete_beam",
+    "barangay": "Mayhay",
+    "widthM": 4,
+    "lengthM": 11.6,
+    "surface": "concrete",
+    "centerXZ": [
+      -4700.79,
+      -397.82
+    ],
+    "ptsXZ": [
+      [
+        -4708.36,
+        -406.65
+      ],
+      [
+        -4700.79,
+        -397.82
+      ]
+    ],
+    "chunkKey": "-10_-1",
+    "waterwayName": "waterway",
+    "waterwayDistM": 5.7,
+    "historicalStatus": "active",
+    "confidence": "verified",
+    "description": "OSM-mapped residential road bridge (12 m long, 4.0 m wide).",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/902151368"
+    ]
+  },
+  {
+    "id": "br_road_904195474",
+    "osmId": 904195474,
+    "name": "Unnamed municipal Bridge",
+    "kind": "road_bridge",
+    "style": "concrete_beam",
+    "barangay": "Silangan Malicboy",
+    "widthM": 3.5,
+    "lengthM": 10.5,
+    "surface": "dirt",
+    "centerXZ": [
+      6092.5,
+      -1296.64
+    ],
+    "ptsXZ": [
+      [
+        6082.04,
+        -1297.74
+      ],
+      [
+        6092.5,
+        -1296.64
+      ]
+    ],
+    "chunkKey": "12_-3",
+    "waterwayName": "waterway",
+    "waterwayDistM": 5.1,
+    "historicalStatus": "active",
+    "confidence": "supported",
+    "description": "OSM-mapped municipal road bridge (11 m long, 3.5 m wide, dirt).",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/904195474"
+    ]
+  },
+  {
+    "id": "br_road_1107040633",
+    "osmId": 1107040633,
+    "name": "Pagbilao Bypass Road",
+    "kind": "road_bridge",
+    "style": "concrete_beam",
+    "barangay": "Ikirin",
+    "widthM": 14,
+    "lengthM": 120.1,
+    "surface": "concrete",
+    "centerXZ": [
+      -3862.36,
+      -1313.17
+    ],
+    "ptsXZ": [
+      [
+        -3981.31,
+        -1329.52
+      ],
+      [
+        -3862.36,
+        -1313.17
+      ]
+    ],
+    "chunkKey": "-8_-3",
+    "waterwayName": null,
+    "waterwayDistM": 384.5,
+    "historicalStatus": "active",
+    "confidence": "verified",
+    "description": "OSM-mapped national road bridge (120 m long, 14.0 m wide, concrete).",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/1107040633"
+    ]
+  },
+  {
+    "id": "br_road_1107040636",
+    "osmId": 1107040636,
+    "name": "Pagbilao Bypass Road",
+    "kind": "road_bridge",
+    "style": "concrete_beam",
+    "barangay": "Ikirin",
+    "widthM": 14,
+    "lengthM": 74,
+    "surface": "concrete",
+    "centerXZ": [
+      -3662.76,
+      -1282.48
+    ],
+    "ptsXZ": [
+      [
+        -3736.17,
+        -1291.53
+      ],
+      [
+        -3662.76,
+        -1282.48
+      ]
+    ],
+    "chunkKey": "-8_-3",
+    "waterwayName": null,
+    "waterwayDistM": 552.5,
+    "historicalStatus": "active",
+    "confidence": "verified",
+    "description": "OSM-mapped national road bridge (74 m long, 14.0 m wide, concrete).",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/1107040636"
+    ]
+  },
+  {
+    "id": "br_road_1107087325",
+    "osmId": 1107087325,
+    "name": "Unnamed provincial Bridge",
+    "kind": "road_bridge",
+    "style": "concrete_beam",
+    "barangay": "Kanluran Malicboy",
+    "widthM": 7,
+    "lengthM": 13.9,
+    "surface": "concrete",
+    "centerXZ": [
+      6552.38,
+      3332.19
+    ],
+    "ptsXZ": [
+      [
+        6549.78,
+        3318.54
+      ],
+      [
+        6552.38,
+        3332.19
+      ]
+    ],
+    "chunkKey": "13_6",
+    "waterwayName": null,
+    "waterwayDistM": 954.8,
+    "historicalStatus": "active",
+    "confidence": "supported",
+    "description": "OSM-mapped provincial road bridge (14 m long, 7.0 m wide, concrete).",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/1107087325"
+    ]
+  },
+  {
+    "id": "br_road_1234603924",
+    "osmId": 1234603924,
+    "name": "Unnamed residential Bridge",
+    "kind": "road_bridge",
+    "style": "concrete_beam",
+    "barangay": "Mayhay",
+    "widthM": 7,
+    "lengthM": 30.4,
+    "surface": "concrete",
+    "centerXZ": [
+      -4650.22,
+      -1017.69
+    ],
+    "ptsXZ": [
+      [
+        -4645.18,
+        -987.71
+      ],
+      [
+        -4650.22,
+        -1017.69
+      ]
+    ],
+    "chunkKey": "-10_-3",
+    "waterwayName": "waterway",
+    "waterwayDistM": 14.2,
+    "historicalStatus": "active",
+    "confidence": "supported",
+    "description": "OSM-mapped residential road bridge (30 m long, 7.0 m wide, concrete).",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/1234603924"
+    ]
+  },
+  {
+    "id": "br_road_1365472865",
+    "osmId": 1365472865,
+    "name": "Unnamed barangay Bridge",
+    "kind": "road_bridge",
+    "style": "concrete_beam",
+    "barangay": "Ikirin",
+    "widthM": 4,
+    "lengthM": 18.3,
+    "surface": "concrete",
+    "centerXZ": [
+      -4080.62,
+      -1348.61
+    ],
+    "ptsXZ": [
+      [
+        -4081.23,
+        -1330.32
+      ],
+      [
+        -4080.62,
+        -1348.61
+      ]
+    ],
+    "chunkKey": "-9_-3",
+    "waterwayName": null,
+    "waterwayDistM": 188.2,
+    "historicalStatus": "active",
+    "confidence": "supported",
+    "description": "OSM-mapped barangay road bridge (18 m long, 4.0 m wide).",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/1365472865"
+    ]
+  },
+  {
+    "id": "br_road_544904970",
+    "osmId": 544904970,
+    "name": "Unnamed footpath Bridge",
+    "kind": "road_bridge",
+    "style": "concrete_beam",
+    "barangay": "Ibabang Palsabangon",
+    "widthM": 2,
+    "lengthM": 32,
+    "surface": "concrete",
+    "centerXZ": [
+      -183.4,
+      -622.75
+    ],
+    "ptsXZ": [
+      [
+        -215.24,
+        -626.03
+      ],
+      [
+        -183.4,
+        -622.75
+      ]
+    ],
+    "chunkKey": "-1_-2",
+    "waterwayName": "waterway",
+    "waterwayDistM": 16.9,
+    "historicalStatus": "active",
+    "confidence": "supported",
+    "description": "OSM-mapped footpath road bridge (32 m long, 2.0 m wide).",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/544904970"
+    ]
+  },
+  {
+    "id": "br_road_681071929",
+    "osmId": 681071929,
+    "name": "Unnamed unpaved Bridge",
+    "kind": "road_bridge",
+    "style": "concrete_beam",
+    "barangay": "Ibabang Polo",
+    "widthM": 3.5,
+    "lengthM": 22.1,
+    "surface": "gravel",
+    "centerXZ": [
+      2262.65,
+      8832.5
+    ],
+    "ptsXZ": [
+      [
+        2242.67,
+        8842.04
+      ],
+      [
+        2262.65,
+        8832.5
+      ]
+    ],
+    "chunkKey": "4_17",
+    "waterwayName": null,
+    "waterwayDistM": 2039.8,
+    "historicalStatus": "active",
+    "confidence": "supported",
+    "description": "OSM-mapped unpaved road bridge (22 m long, 3.5 m wide).",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/681071929"
+    ]
+  },
+  {
+    "id": "br_road_732770590",
+    "osmId": 732770590,
+    "name": "Unnamed footpath Bridge",
+    "kind": "road_bridge",
+    "style": "concrete_beam",
+    "barangay": "Ilayang Palsabangon",
+    "widthM": 2,
+    "lengthM": 40.4,
+    "surface": "concrete",
+    "centerXZ": [
+      -1099.62,
+      -2632.24
+    ],
+    "ptsXZ": [
+      [
+        -1100.1,
+        -2672.64
+      ],
+      [
+        -1099.62,
+        -2632.24
+      ]
+    ],
+    "chunkKey": "-3_-6",
+    "waterwayName": "Palsabangon River",
+    "waterwayDistM": 23.4,
+    "historicalStatus": "active",
+    "confidence": "supported",
+    "description": "OSM-mapped footpath road bridge (40 m long, 2.0 m wide).",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/732770590"
+    ]
+  },
+  {
+    "id": "br_road_1427029591",
+    "osmId": 1427029591,
+    "name": "Unnamed footpath Bridge",
+    "kind": "road_bridge",
+    "style": "concrete_beam",
+    "barangay": "Bukal",
+    "widthM": 2,
+    "lengthM": 5,
+    "surface": "concrete",
+    "centerXZ": [
+      -5196.66,
+      -411.27
+    ],
+    "ptsXZ": [
+      [
+        -5194.17,
+        -415.65
+      ],
+      [
+        -5196.66,
+        -411.27
+      ]
+    ],
+    "chunkKey": "-11_-1",
+    "waterwayName": "waterway",
+    "waterwayDistM": 2.2,
+    "historicalStatus": "active",
+    "confidence": "supported",
+    "description": "OSM-mapped footpath road bridge (5 m long, 2.0 m wide).",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/1427029591"
+    ]
+  },
+  {
+    "id": "br_rail_243022431",
+    "osmId": 243022431,
+    "name": "PNR South Main Line Steel Truss Bridge",
+    "kind": "rail_bridge",
+    "style": "steel_truss",
+    "barangay": "Pinagbayanan",
+    "widthM": 4.2,
+    "lengthM": 31,
+    "surface": "ballast_timber",
+    "centerXZ": [
+      -3860.57,
+      -59.52
+    ],
+    "ptsXZ": [
+      [
+        -3891.41,
+        -62.58
+      ],
+      [
+        -3860.57,
+        -59.52
+      ]
+    ],
+    "chunkKey": "-8_-1",
+    "waterwayName": "Pagbilao River",
+    "waterwayDistM": 16.5,
+    "historicalStatus": "historic_pnr_inactive",
+    "confidence": "verified",
+    "description": "PNR South Main Line (1067 mm gauge) truss railway bridge (31 m).",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/243022431"
+    ]
+  },
+  {
+    "id": "br_rail_243022476",
+    "osmId": 243022476,
+    "name": "PNR South Main Line Rail Bridge",
+    "kind": "rail_bridge",
+    "style": "concrete_beam",
+    "barangay": "Ibabang Palsabangon",
+    "widthM": 4.2,
+    "lengthM": 55.2,
+    "surface": "ballast_timber",
+    "centerXZ": [
+      3.99,
+      -1847.86
+    ],
+    "ptsXZ": [
+      [
+        -51.07,
+        -1843.86
+      ],
+      [
+        3.99,
+        -1847.86
+      ]
+    ],
+    "chunkKey": "0_-4",
+    "waterwayName": "Palsabangon River",
+    "waterwayDistM": 29.7,
+    "historicalStatus": "historic_pnr_inactive",
+    "confidence": "verified",
+    "description": "PNR South Main Line (1067 mm gauge) girder railway bridge (55 m).",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/243022476"
+    ]
+  },
+  {
+    "id": "br_rail_243027581",
+    "osmId": 243027581,
+    "name": "PNR South Main Line Rail Bridge",
+    "kind": "rail_bridge",
+    "style": "concrete_beam",
+    "barangay": "Alupaye",
+    "widthM": 4.2,
+    "lengthM": 20.2,
+    "surface": "ballast_timber",
+    "centerXZ": [
+      -6514.99,
+      2748
+    ],
+    "ptsXZ": [
+      [
+        -6531.22,
+        2760.08
+      ],
+      [
+        -6514.99,
+        2748
+      ]
+    ],
+    "chunkKey": "-14_5",
+    "waterwayName": "waterway",
+    "waterwayDistM": 10.8,
+    "historicalStatus": "historic_pnr_inactive",
+    "confidence": "verified",
+    "description": "PNR South Main Line (1067 mm gauge) girder railway bridge (20 m).",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/243027581"
+    ]
+  },
+  {
+    "id": "br_rail_544904965",
+    "osmId": 544904965,
+    "name": "PNR South Main Line Rail Bridge",
+    "kind": "rail_bridge",
+    "style": "concrete_beam",
+    "barangay": "Ibabang Palsabangon",
+    "widthM": 4.2,
+    "lengthM": 25.4,
+    "surface": "ballast_timber",
+    "centerXZ": [
+      -1415.9,
+      -991.21
+    ],
+    "ptsXZ": [
+      [
+        -1427.53,
+        -968.68
+      ],
+      [
+        -1415.9,
+        -991.21
+      ]
+    ],
+    "chunkKey": "-3_-2",
+    "waterwayName": "waterway",
+    "waterwayDistM": 8.8,
+    "historicalStatus": "historic_pnr_inactive",
+    "confidence": "verified",
+    "description": "PNR South Main Line (1067 mm gauge) girder railway bridge (25 m).",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/544904965"
+    ]
+  },
+  {
+    "id": "br_rail_820304281",
+    "osmId": 820304281,
+    "name": "PNR South Main Line Rail Bridge",
+    "kind": "rail_bridge",
+    "style": "concrete_beam",
+    "barangay": "Ibabang Palsabangon",
+    "widthM": 4.2,
+    "lengthM": 21.9,
+    "surface": "ballast_timber",
+    "centerXZ": [
+      1477.68,
+      -1729.92
+    ],
+    "ptsXZ": [
+      [
+        1455.82,
+        -1729.52
+      ],
+      [
+        1477.68,
+        -1729.92
+      ]
+    ],
+    "chunkKey": "2_-4",
+    "waterwayName": "waterway",
+    "waterwayDistM": 17.6,
+    "historicalStatus": "historic_pnr_inactive",
+    "confidence": "verified",
+    "description": "PNR South Main Line (1067 mm gauge) girder railway bridge (22 m).",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/820304281"
+    ]
+  },
+  {
+    "id": "br_rail_820304742",
+    "osmId": 820304742,
+    "name": "PNR South Main Line Rail Bridge",
+    "kind": "rail_bridge",
+    "style": "concrete_beam",
+    "barangay": "Binahaan",
+    "widthM": 4.2,
+    "lengthM": 20.6,
+    "surface": "ballast_timber",
+    "centerXZ": [
+      3847.07,
+      -2298.79
+    ],
+    "ptsXZ": [
+      [
+        3826.45,
+        -2298.6
+      ],
+      [
+        3847.07,
+        -2298.79
+      ]
+    ],
+    "chunkKey": "7_-5",
+    "waterwayName": "waterway",
+    "waterwayDistM": 10.5,
+    "historicalStatus": "historic_pnr_inactive",
+    "confidence": "verified",
+    "description": "PNR South Main Line (1067 mm gauge) girder railway bridge (21 m).",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/820304742"
+    ]
+  },
+  {
+    "id": "br_rail_904195472",
+    "osmId": 904195472,
+    "name": "PNR South Main Line Rail Bridge",
+    "kind": "rail_bridge",
+    "style": "concrete_beam",
+    "barangay": "Silangan Malicboy",
+    "widthM": 4.2,
+    "lengthM": 12.9,
+    "surface": "ballast_timber",
+    "centerXZ": [
+      6850.33,
+      -990.24
+    ],
+    "ptsXZ": [
+      [
+        6838.94,
+        -996.31
+      ],
+      [
+        6850.33,
+        -990.24
+      ]
+    ],
+    "chunkKey": "13_-2",
+    "waterwayName": "Malicboy River",
+    "waterwayDistM": 5.9,
+    "historicalStatus": "historic_pnr_inactive",
+    "confidence": "verified",
+    "description": "PNR South Main Line (1067 mm gauge) girder railway bridge (13 m).",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/904195472"
+    ]
+  },
+  {
+    "id": "br_hist_bigo",
+    "osmId": 0,
+    "name": "Bigo Bridge (Puente de Ibabang Bukal)",
+    "kind": "historic_bridge",
+    "style": "stone_arch",
+    "barangay": "Bigo",
+    "widthM": 4.5,
+    "lengthM": 14,
+    "surface": "adobe_stone",
+    "centerXZ": [
+      -8485.83,
+      -2804.05
+    ],
+    "ptsXZ": [
+      [
+        -8492.28,
+        -2806.78
+      ],
+      [
+        -8479.38,
+        -2801.32
+      ]
+    ],
+    "chunkKey": "-17_-6",
+    "waterwayName": null,
+    "waterwayDistM": 274.3,
+    "historicalStatus": "spanish_era_1856",
+    "confidence": "supported",
+    "description": "Built in 1856 during the Spanish colonial era from cut adobe stones, lime, and honey via polo y servicio. Official tourism places it in Sitio Imbargo, Barangay Bigo (representative barangay corridor coordinate pending exact survey pin).",
+    "sourceUrls": [
+      "https://tourism.pagbilao.gov.ph/Immovable.html"
+    ]
+  },
+  {
+    "id": "br_hist_calibuyboy",
+    "osmId": 0,
+    "name": "Calibuyboy Bridge",
+    "kind": "historic_bridge",
+    "style": "stone_arch",
+    "barangay": "Antipolo",
+    "widthM": 4,
+    "lengthM": 6.5,
+    "surface": "adobe_stone",
+    "centerXZ": [
+      -5683.7,
+      -1648.78
+    ],
+    "ptsXZ": [
+      [
+        -5686.29,
+        -1646.81
+      ],
+      [
+        -5681.11,
+        -1650.75
+      ]
+    ],
+    "chunkKey": "-12_-4",
+    "waterwayName": null,
+    "waterwayDistM": 676.2,
+    "historicalStatus": "spanish_era_1870s",
+    "confidence": "estimated",
+    "description": "1870s Spanish-era adobe block and lime stone bridge spanning ~5+ m along Tayabas–Pagbilao Road. Exact GPS centerline pin unverified in OSM; placed on approximate Tayabas–Pagbilao corridor.",
+    "sourceUrls": [
+      "https://tourism.pagbilao.gov.ph/Immovable.html"
+    ]
+  },
+  {
+    "id": "br_hist_iyakin",
+    "osmId": 0,
+    "name": "Iyakin Bridge",
+    "kind": "historic_bridge",
+    "style": "stone_arch",
+    "barangay": "Tukalan",
+    "widthM": 4.2,
+    "lengthM": 10,
+    "surface": "adobe_stone",
+    "centerXZ": [
+      -5638.28,
+      -3202.81
+    ],
+    "ptsXZ": [
+      [
+        -5643.12,
+        -3204.05
+      ],
+      [
+        -5633.44,
+        -3201.57
+      ]
+    ],
+    "chunkKey": "-12_-7",
+    "waterwayName": "waterway",
+    "waterwayDistM": 7,
+    "historicalStatus": "spanish_era_1870s",
+    "confidence": "estimated",
+    "description": "1870s Spanish-era stone bridge of adobe, molasses, and lime powder in Sitio Pag-asa, Brgy. Bukal along the old Calle Real. Snapped to nearest OSM crossing pending field GPS verification.",
+    "sourceUrls": [
+      "https://tourism.pagbilao.gov.ph/Immovable.html"
+    ]
+  },
+  {
+    "id": "br_hist_salak",
+    "osmId": 0,
+    "name": "Tulay ng Salak",
+    "kind": "historic_bridge",
+    "style": "concrete_beam",
+    "barangay": "Silangan Malicboy",
+    "widthM": 2.29,
+    "lengthM": 8.94,
+    "surface": "concrete",
+    "centerXZ": [
+      6081.62,
+      -1298.09
+    ],
+    "ptsXZ": [
+      [
+        6078.84,
+        -1301.59
+      ],
+      [
+        6084.4,
+        -1294.59
+      ]
+    ],
+    "chunkKey": "12_-3",
+    "waterwayName": "waterway",
+    "waterwayDistM": 4.8,
+    "historicalStatus": "american_era",
+    "confidence": "estimated",
+    "description": "American colonial concrete beam bridge measuring 8.94 m long × 2.29 m wide in Sitio Pulang Lupa, Brgy. Silangang Malicboy (official LGU dimensions). Exact GPS pin snapped to nearest local bridge crossing.",
+    "sourceUrls": [
+      "https://tourism.pagbilao.gov.ph/Immovable.html"
+    ]
+  }
+]

@@ -1,0 +1,111 @@
+{
+  "generatedAt": "2026-12-25T05:06:42.671Z",
+  "buildings": {
+    "totalImportedFootprints": 2586,
+    "totalModeled": 2483,
+    "outsideMunicipalBoundary": 103,
+    "invalidOrSkippedGeometry": 0,
+    "byCategory": {
+      "unknown": 2205,
+      "industrial": 7,
+      "church": 8,
+      "government": 10,
+      "school": 36,
+      "commercial": 3,
+      "store": 4,
+      "residential": 205,
+      "chapel": 2,
+      "health": 2,
+      "market": 1
+    },
+    "byConfidence": {
+      "verified": 64,
+      "supported": 227,
+      "estimated": 0,
+      "unknown": 2192
+    },
+    "unidentifiedUnknownCount": 2205,
+    "customLandmarkBuildings": 6,
+    "withOsmHeight": 0,
+    "withOsmLevels": 11,
+    "buildingRoadOverlapWarnings": 1,
+    "overlapSamples": [
+      {
+        "buildingId": "b_1314551680",
+        "buildingName": null,
+        "roadOsmId": 232552074,
+        "distM": 3.8
+      }
+    ]
+  },
+  "roads": {
+    "totalImportedWays": 1428,
+    "filteredProposedOrConstruction": 27,
+    "outsideMunicipalBoundary": 582,
+    "totalGeneratedSegments": 819,
+    "withOsmWidth": 159,
+    "duplicateGeometryWarnings": 0,
+    "intersectionNodes": 710,
+    "unconnectedEndpoints": 239,
+    "byClass": {
+      "national": 105,
+      "provincial": 22,
+      "barangay": 78,
+      "municipal": 46,
+      "residential": 564,
+      "footpath": 3,
+      "unpaved": 1
+    }
+  },
+  "bridges": {
+    "total": 42,
+    "roadBridges": 31,
+    "railBridges": 7,
+    "historicBridges": 4,
+    "nearMappedWaterway": 34
+  },
+  "railways": {
+    "totalTrackSegments": 23,
+    "gaugeMm": 1067
+  },
+  "landmarks": {
+    "totalDiscovered": 86,
+    "totalPlaced": 81,
+    "customModeled": 18,
+    "osmModeled": 63,
+    "unverifiedLocationList": [
+      {
+        "name": "Goyma Well (1870 Spanish well, Brgy. Sta. Catalina)",
+        "status": "unverified_exact_gps",
+        "note": "Documented in official tourism; exact cadastral well pin pending survey."
+      },
+      {
+        "name": "Bukal ng Itang (Brgy. Antipolo spring well)",
+        "status": "unverified_exact_gps",
+        "note": "Documented natural spring well (0.61 m mouth, 2.13 m depth); exact GPS pin pending."
+      },
+      {
+        "name": "Pagbilao Old Cemetery (Brgy. Castillo / Mapagong)",
+        "status": "unverified_exact_gps",
+        "note": "Documented 3 ha site along Pan-Philippine Hwy; boundary polygon pending."
+      },
+      {
+        "name": "Our Lady of the Most Holy Rosary Seminary",
+        "status": "unverified_exact_gps",
+        "note": "Documented cultural institution (Brgy. Mapagong area); exact footprint verification pending."
+      },
+      {
+        "name": "Talipan National High School",
+        "status": "unverified_exact_gps",
+        "note": "Founded 1973 ~4 km west of town proper; verify exact campus polygon in OSM."
+      }
+    ]
+  },
+  "sourceHierarchy": [
+    "1. Official Pagbilao LGU records (pagbilao.gov.ph, tourism.pagbilao.gov.ph)",
+    "2. Philippine Statistics Authority (PSA) 27 Barangay Boundaries (GeoRiskPH)",
+    "3. Copernicus DEM GLO-30 (ESA / AWS Open Data)",
+    "4. OpenStreetMap vector footprints, roads, bridges, PNR railways, amenities (ODbL)",
+    "5. Carefully labeled estimates (heights, fallback road widths: Nat 10 m / Prov 8 m / Brgy 4 m)"
+  ]
+}

@@ -1,0 +1,2604 @@
+[
+  {
+    "id": "lm_st_catherine",
+    "name": "St. Catherine of Alexandria Parish",
+    "category": "Church",
+    "description": "Centuries-old parish church across from Municipal Hall featuring cross-shaped adobe masonry architecture and a 40-ft bell tower housing four bells (one dated 1784).",
+    "wgs": [
+      13.97242,
+      121.68638
+    ],
+    "utm": [
+      358113.2,
+      1545068.88
+    ],
+    "worldXZ": [
+      -4407.78,
+      -305.34
+    ],
+    "footprintXZ": null,
+    "osmSource": "https://tourism.pagbilao.gov.ph/Immovable.html · https://www.openstreetmap.org/way/682196772",
+    "sourceUrls": [
+      "https://tourism.pagbilao.gov.ph/Immovable.html",
+      "https://www.openstreetmap.org/way/682196772"
+    ],
+    "accuracyStatus": "VERIFIED — Custom 3D model",
+    "confidence": "verified",
+    "status": "modeled_custom",
+    "customModelId": "st_catherine_parish",
+    "linkedBuildingId": "b_682196772",
+    "historicalStatus": "historic_spanish_era",
+    "enterable": false,
+    "barangay": "Barangay 5 Santa Catalina (Pob.)",
+    "chunkKey": "-9_-1"
+  },
+  {
+    "id": "lm_municipal_hall",
+    "name": "Pagbilao Municipal Building",
+    "category": "Government",
+    "description": "Town civic center since 1927 along Bonifacio St. / J. P. Rizal St., facing Pagbilao Park and flanked by the Rural Health Unit, Sentrong Pangkabuhayan, and Fire Station.",
+    "wgs": [
+      13.97124,
+      121.68648
+    ],
+    "utm": [
+      358123.28,
+      1544938.29
+    ],
+    "worldXZ": [
+      -4397.7,
+      -174.75
+    ],
+    "footprintXZ": null,
+    "osmSource": "https://tourism.pagbilao.gov.ph/Immovable.html · https://www.openstreetmap.org/way/910034071",
+    "sourceUrls": [
+      "https://tourism.pagbilao.gov.ph/Immovable.html",
+      "https://www.openstreetmap.org/way/910034071"
+    ],
+    "accuracyStatus": "VERIFIED — Custom 3D model",
+    "confidence": "verified",
+    "status": "modeled_custom",
+    "customModelId": "pagbilao_municipal_hall",
+    "linkedBuildingId": "b_910034071",
+    "historicalStatus": "historic_1927",
+    "enterable": false,
+    "barangay": "Barangay 5 Santa Catalina (Pob.)",
+    "chunkKey": "-9_-1"
+  },
+  {
+    "id": "lm_fire_station",
+    "name": "Pagbilao Fire Station (BFP)",
+    "category": "Emergency",
+    "description": "Bureau of Fire Protection municipal fire station adjacent to the Municipal Hall civic block (Hotline: 042-797-0932).",
+    "wgs": [
+      13.97166,
+      121.68727
+    ],
+    "utm": [
+      358208.88,
+      1544984.28
+    ],
+    "worldXZ": [
+      -4312.1,
+      -220.74
+    ],
+    "footprintXZ": null,
+    "osmSource": "https://pagbilao.gov.ph/ · https://www.openstreetmap.org/node/8658936550",
+    "sourceUrls": [
+      "https://pagbilao.gov.ph/",
+      "https://www.openstreetmap.org/node/8658936550"
+    ],
+    "accuracyStatus": "VERIFIED — Custom 3D model",
+    "confidence": "verified",
+    "status": "modeled_custom",
+    "customModelId": "pagbilao_fire_station",
+    "linkedBuildingId": null,
+    "historicalStatus": "active_public",
+    "enterable": false,
+    "barangay": "Barangay 5 Santa Catalina (Pob.)",
+    "chunkKey": "-9_-1"
+  },
+  {
+    "id": "lm_rhu",
+    "name": "Pagbilao Sentrong Pangkalusugan (RHU)",
+    "category": "Health",
+    "description": "Pagbilao Rural Health Unit & Municipal Health Office (DOH ref: DOH000000000003892), offering primary care, maternal, and animal bite services.",
+    "wgs": [
+      13.97146,
+      121.68709
+    ],
+    "utm": [
+      358189.31,
+      1544962.26
+    ],
+    "worldXZ": [
+      -4331.67,
+      -198.72
+    ],
+    "footprintXZ": null,
+    "osmSource": "https://pagbilao.gov.ph/ · https://www.openstreetmap.org/way/1026735156",
+    "sourceUrls": [
+      "https://pagbilao.gov.ph/",
+      "https://www.openstreetmap.org/way/1026735156"
+    ],
+    "accuracyStatus": "VERIFIED — Custom 3D model",
+    "confidence": "verified",
+    "status": "modeled_custom",
+    "customModelId": "pagbilao_rhu",
+    "linkedBuildingId": "b_1026735156",
+    "historicalStatus": "active_public",
+    "enterable": false,
+    "barangay": "Barangay 5 Santa Catalina (Pob.)",
+    "chunkKey": "-9_-1"
+  },
+  {
+    "id": "lm_pamilihang_bayan",
+    "name": "Pamilihang Bayan ng Pagbilao",
+    "category": "Market",
+    "description": "One of Quezon Province’s oldest public markets (est. 1916), Brgy. Del Carmen. Spanning ~0.837 ha with 120 concrete stalls, white-tiled floors, and red galvanized roof.",
+    "wgs": [
+      13.96918,
+      121.68824
+    ],
+    "utm": [
+      358312.15,
+      1544709.36
+    ],
+    "worldXZ": [
+      -4208.83,
+      54.18
+    ],
+    "footprintXZ": null,
+    "osmSource": "https://tourism.pagbilao.gov.ph/Immovable.html · https://www.openstreetmap.org/way/1026740873",
+    "sourceUrls": [
+      "https://tourism.pagbilao.gov.ph/Immovable.html",
+      "https://www.openstreetmap.org/way/1026740873"
+    ],
+    "accuracyStatus": "VERIFIED — Custom 3D model",
+    "confidence": "verified",
+    "status": "modeled_custom",
+    "customModelId": "pamilihang_bayan",
+    "linkedBuildingId": "b_1026740873",
+    "historicalStatus": "historic_1916",
+    "enterable": false,
+    "barangay": "Barangay 3 Del Carmen (Pob.)",
+    "chunkKey": "-9_0"
+  },
+  {
+    "id": "lm_pagbilao_railroad",
+    "name": "Pagbilao Railroad Station (Incomplete Ruin)",
+    "category": "Historical",
+    "description": "1914 Manila Railroad Company / PNR station located ~40 m from the public market. Modeled as its documented surviving incomplete condition (~10% remaining foundation and structural stubs).",
+    "wgs": [
+      13.96926,
+      121.68889
+    ],
+    "utm": [
+      358382.42,
+      1544717.82
+    ],
+    "worldXZ": [
+      -4138.56,
+      45.72
+    ],
+    "footprintXZ": null,
+    "osmSource": "https://tourism.pagbilao.gov.ph/Immovable.html",
+    "sourceUrls": [
+      "https://tourism.pagbilao.gov.ph/Immovable.html"
+    ],
+    "accuracyStatus": "SUPPORTED — Custom 3D model",
+    "confidence": "supported",
+    "status": "modeled_custom",
+    "customModelId": "pagbilao_railroad_ruin",
+    "linkedBuildingId": null,
+    "historicalStatus": "ruin_10_percent",
+    "enterable": false,
+    "barangay": "Barangay 2 Daungan (Pob.)",
+    "chunkKey": "-9_0"
+  },
+  {
+    "id": "lm_saint_anne",
+    "name": "Saint Anne Parish and Diocesan Shrine",
+    "category": "Church",
+    "description": "Diocesan shrine in Silangang Malicboy featuring a vibrant stained-glass facade depicting Saint Anne and a five-level bell tower.",
+    "wgs": [
+      13.98072,
+      121.78934
+    ],
+    "utm": [
+      369240.34,
+      1545927.83
+    ],
+    "worldXZ": [
+      6719.36,
+      -1164.29
+    ],
+    "footprintXZ": null,
+    "osmSource": "https://tourism.pagbilao.gov.ph/Immovable.html · https://www.openstreetmap.org/way/297229591",
+    "sourceUrls": [
+      "https://tourism.pagbilao.gov.ph/Immovable.html",
+      "https://www.openstreetmap.org/way/297229591"
+    ],
+    "accuracyStatus": "VERIFIED — Custom 3D model",
+    "confidence": "verified",
+    "status": "modeled_custom",
+    "customModelId": "saint_anne_shrine",
+    "linkedBuildingId": "b_297229591",
+    "historicalStatus": "heritage_shrine",
+    "enterable": false,
+    "barangay": "Silangan Malicboy",
+    "chunkKey": "13_-3"
+  },
+  {
+    "id": "lm_malicboy_pnr",
+    "name": "PNR Station (Silangang Malicboy)",
+    "category": "Historical",
+    "description": "Early Quezon PNR station (~80 m² concrete foundation, weathered hardwood remnants, deteriorated roof, faint red/green paint traces).",
+    "wgs": [
+      13.9792,
+      121.7908
+    ],
+    "utm": [
+      369397.19,
+      1545758.89
+    ],
+    "worldXZ": [
+      6876.21,
+      -995.35
+    ],
+    "footprintXZ": null,
+    "osmSource": "https://tourism.pagbilao.gov.ph/Immovable.html",
+    "sourceUrls": [
+      "https://tourism.pagbilao.gov.ph/Immovable.html"
+    ],
+    "accuracyStatus": "SUPPORTED — Custom 3D model",
+    "confidence": "supported",
+    "status": "modeled_custom",
+    "customModelId": "malicboy_pnr_ruin",
+    "linkedBuildingId": null,
+    "historicalStatus": "deteriorated_historic",
+    "enterable": false,
+    "barangay": "Silangan Malicboy",
+    "chunkKey": "13_-2"
+  },
+  {
+    "id": "lm_police",
+    "name": "Pagbilao Police Office (PNP)",
+    "category": "Emergency",
+    "description": "Philippine National Police municipal station serving Pagbilao along Maharlika Highway corridor (Hotline: 042-797-2854).",
+    "wgs": [
+      13.96013,
+      121.65316
+    ],
+    "utm": [
+      354516.74,
+      1543729.46
+    ],
+    "worldXZ": [
+      -8004.24,
+      1034.08
+    ],
+    "footprintXZ": null,
+    "osmSource": "https://pagbilao.gov.ph/ · https://www.openstreetmap.org/node/2855374149",
+    "sourceUrls": [
+      "https://pagbilao.gov.ph/",
+      "https://www.openstreetmap.org/node/2855374149"
+    ],
+    "accuracyStatus": "VERIFIED — Custom 3D model",
+    "confidence": "verified",
+    "status": "modeled_custom",
+    "customModelId": "pagbilao_police_station",
+    "linkedBuildingId": null,
+    "historicalStatus": "active_public",
+    "enterable": false,
+    "barangay": "Talipan",
+    "chunkKey": "-17_2"
+  },
+  {
+    "id": "lm_salvanera_house",
+    "name": "Dr. Cesar Gudani Salvanera Ancestral House",
+    "category": "Historical",
+    "description": "Two-story chocolate-brown ancestral house in Brgy. Sta. Catalina near the public market reflecting late 1800s/early 1900s colonial craftsmanship (approximate plot pending cadastral survey).",
+    "wgs": [
+      13.97015,
+      121.6881
+    ],
+    "utm": [
+      358297.62,
+      1544816.74
+    ],
+    "worldXZ": [
+      -4223.36,
+      -53.2
+    ],
+    "footprintXZ": null,
+    "osmSource": "https://tourism.pagbilao.gov.ph/Immovable.html",
+    "sourceUrls": [
+      "https://tourism.pagbilao.gov.ph/Immovable.html"
+    ],
+    "accuracyStatus": "ESTIMATED — Custom 3D model",
+    "confidence": "estimated",
+    "status": "modeled_custom",
+    "customModelId": "salvanera_ancestral_house",
+    "linkedBuildingId": null,
+    "historicalStatus": "heritage_ancestral",
+    "enterable": false,
+    "barangay": "Barangay 5 Santa Catalina (Pob.)",
+    "chunkKey": "-9_-1"
+  },
+  {
+    "id": "lm_gloria_house",
+    "name": "Gloria Ancestral House",
+    "category": "Historical",
+    "description": "1930s two-story hardwood coastal ancestral home near Wharf (Daungan) / Tambak River built by Emilio Gloria and Agripina Sio (approximate plot pending survey).",
+    "wgs": [
+      13.9662,
+      121.6897
+    ],
+    "utm": [
+      358468.05,
+      1544378.84
+    ],
+    "worldXZ": [
+      -4052.93,
+      384.7
+    ],
+    "footprintXZ": null,
+    "osmSource": "https://tourism.pagbilao.gov.ph/Immovable.html",
+    "sourceUrls": [
+      "https://tourism.pagbilao.gov.ph/Immovable.html"
+    ],
+    "accuracyStatus": "ESTIMATED — Custom 3D model",
+    "confidence": "estimated",
+    "status": "modeled_custom",
+    "customModelId": "gloria_ancestral_house",
+    "linkedBuildingId": null,
+    "historicalStatus": "heritage_1930s",
+    "enterable": false,
+    "barangay": "Pinagbayanan",
+    "chunkKey": "-9_0"
+  },
+  {
+    "id": "lm_baywalk_daungan",
+    "name": "Baywalk Daungan (Pantalan ng Pagbilao)",
+    "category": "Transportation",
+    "description": "Concrete pier spanning ~103 m × 22 m with tiled floors, wooden stalls, and green-roofed shelters serving mainland and coastal bangkeros.",
+    "wgs": [
+      13.9652,
+      121.6902
+    ],
+    "utm": [
+      358521.46,
+      1544267.92
+    ],
+    "worldXZ": [
+      -3999.52,
+      495.62
+    ],
+    "footprintXZ": null,
+    "osmSource": "https://tourism.pagbilao.gov.ph/Immovable.html",
+    "sourceUrls": [
+      "https://tourism.pagbilao.gov.ph/Immovable.html"
+    ],
+    "accuracyStatus": "ESTIMATED — Custom 3D model",
+    "confidence": "estimated",
+    "status": "modeled_custom",
+    "customModelId": "baywalk_daungan",
+    "linkedBuildingId": null,
+    "historicalStatus": "historic_1950s_upgraded",
+    "enterable": false,
+    "barangay": "Pinagbayanan",
+    "chunkKey": "-8_0"
+  },
+  {
+    "id": "lm_pces",
+    "name": "Pagbilao Central Elementary School",
+    "category": "School",
+    "description": "Founded August 4, 1912 in Brgy. Del Carmen; multi-building campus featuring the Gabaldon heritage schoolhouse and the 1922 Home Economics (H.E.) Hall.",
+    "wgs": [
+      13.9683,
+      121.6825
+    ],
+    "utm": [
+      357691.51,
+      1544615.45
+    ],
+    "worldXZ": [
+      -4829.47,
+      148.09
+    ],
+    "footprintXZ": null,
+    "osmSource": "https://tourism.pagbilao.gov.ph/Cultural%20Instituition.html",
+    "sourceUrls": [
+      "https://tourism.pagbilao.gov.ph/Cultural%20Instituition.html"
+    ],
+    "accuracyStatus": "SUPPORTED — Custom 3D model",
+    "confidence": "supported",
+    "status": "modeled_custom",
+    "customModelId": "pces_gabaldon",
+    "linkedBuildingId": null,
+    "historicalStatus": "historic_1912",
+    "enterable": false,
+    "barangay": "Mapagong",
+    "chunkKey": "-10_0"
+  },
+  {
+    "id": "lm_pees_marcos",
+    "name": "Pagbilao East Elementary School (Marcos Type Bldg.)",
+    "category": "School",
+    "description": "Founded 1975. Houses the distinctive sky-blue and yellow-green five-classroom Marcos Type Prefabricated Building with red roof and hand-painted murals.",
+    "wgs": [
+      13.96805,
+      121.6833
+    ],
+    "utm": [
+      357777.78,
+      1544587.31
+    ],
+    "worldXZ": [
+      -4743.2,
+      176.23
+    ],
+    "footprintXZ": null,
+    "osmSource": "https://tourism.pagbilao.gov.ph/Immovable.html · https://tourism.pagbilao.gov.ph/Cultural%20Instituition.html",
+    "sourceUrls": [
+      "https://tourism.pagbilao.gov.ph/Immovable.html",
+      "https://tourism.pagbilao.gov.ph/Cultural%20Instituition.html"
+    ],
+    "accuracyStatus": "ESTIMATED — Custom 3D model",
+    "confidence": "estimated",
+    "status": "modeled_custom",
+    "customModelId": "marcos_type_building",
+    "linkedBuildingId": null,
+    "historicalStatus": "historic_1975",
+    "enterable": false,
+    "barangay": "Barangay 3 Del Carmen (Pob.)",
+    "chunkKey": "-10_0"
+  },
+  {
+    "id": "lm_pwes",
+    "name": "Pagbilao West Elementary School",
+    "category": "School",
+    "description": "Founded 1975 on a 4.8-hectare site in western Poblacion / Del Carmen serving learners from western Pagbilao.",
+    "wgs": [
+      13.96927,
+      121.68201
+    ],
+    "utm": [
+      357639.17,
+      1544723.04
+    ],
+    "worldXZ": [
+      -4881.81,
+      40.5
+    ],
+    "footprintXZ": null,
+    "osmSource": "https://tourism.pagbilao.gov.ph/Cultural%20Instituition.html",
+    "sourceUrls": [
+      "https://tourism.pagbilao.gov.ph/Cultural%20Instituition.html"
+    ],
+    "accuracyStatus": "SUPPORTED — OSM footprint",
+    "confidence": "supported",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": null,
+    "historicalStatus": "est_1975",
+    "enterable": false,
+    "barangay": "Barangay 3 Del Carmen (Pob.)",
+    "chunkKey": "-10_0"
+  },
+  {
+    "id": "lm_qnas",
+    "name": "Quezon National Agricultural School (QNAS)",
+    "category": "School",
+    "description": "Founded 1960; leading technical-vocational and agricultural educational campus in Silangang Malicboy.",
+    "wgs": [
+      13.97939,
+      121.7971
+    ],
+    "utm": [
+      370077.84,
+      1545776.44
+    ],
+    "worldXZ": [
+      7556.86,
+      -1012.9
+    ],
+    "footprintXZ": null,
+    "osmSource": "https://tourism.pagbilao.gov.ph/Cultural%20Instituition.html · https://www.openstreetmap.org/way/786444131",
+    "sourceUrls": [
+      "https://tourism.pagbilao.gov.ph/Cultural%20Instituition.html",
+      "https://www.openstreetmap.org/way/786444131"
+    ],
+    "accuracyStatus": "VERIFIED — OSM footprint",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": null,
+    "historicalStatus": "est_1960",
+    "enterable": false,
+    "barangay": "Silangan Malicboy",
+    "chunkKey": "15_-3"
+  },
+  {
+    "id": "lm_pagbilao_academy",
+    "name": "Pagbilao Academy",
+    "category": "School",
+    "description": "Founded 1949 by Don Raymundo Kagahastian and Judge Vicente Del Rosario; one of Pagbilao’s oldest private secondary schools.",
+    "wgs": [
+      13.97076,
+      121.68743
+    ],
+    "utm": [
+      358225.61,
+      1544884.62
+    ],
+    "worldXZ": [
+      -4295.37,
+      -121.08
+    ],
+    "footprintXZ": null,
+    "osmSource": "https://tourism.pagbilao.gov.ph/Cultural%20Instituition.html · https://www.openstreetmap.org/way/29858925",
+    "sourceUrls": [
+      "https://tourism.pagbilao.gov.ph/Cultural%20Instituition.html",
+      "https://www.openstreetmap.org/way/29858925"
+    ],
+    "accuracyStatus": "VERIFIED — OSM footprint",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": null,
+    "historicalStatus": "est_1949",
+    "enterable": false,
+    "barangay": "Barangay 5 Santa Catalina (Pob.)",
+    "chunkKey": "-9_-1"
+  },
+  {
+    "id": "lm_bigo_bridge",
+    "name": "Bigo Bridge (Puente de Ibabang Bukal)",
+    "category": "Bridge",
+    "description": "Historic 1856 Spanish-era adobe stone arch bridge in Sitio Imbargo, Brgy. Bigo.",
+    "wgs": [
+      13.9948,
+      121.6485
+    ],
+    "utm": [
+      354035.15,
+      1547567.59
+    ],
+    "worldXZ": [
+      -8485.83,
+      -2804.05
+    ],
+    "footprintXZ": null,
+    "osmSource": "https://tourism.pagbilao.gov.ph/Immovable.html",
+    "sourceUrls": [
+      "https://tourism.pagbilao.gov.ph/Immovable.html"
+    ],
+    "accuracyStatus": "SUPPORTED — Custom 3D model",
+    "confidence": "supported",
+    "status": "modeled_custom",
+    "customModelId": "br_hist_bigo",
+    "linkedBuildingId": null,
+    "historicalStatus": "spanish_era_1856",
+    "enterable": false,
+    "barangay": "Bigo",
+    "chunkKey": "-17_-6"
+  },
+  {
+    "id": "lm_calibuyboy_bridge",
+    "name": "Calibuyboy Bridge",
+    "category": "Bridge",
+    "description": "1870s Spanish-era stone bridge along Tayabas–Pagbilao Road.",
+    "wgs": [
+      13.9845,
+      121.6745
+    ],
+    "utm": [
+      356837.28,
+      1546412.32
+    ],
+    "worldXZ": [
+      -5683.7,
+      -1648.78
+    ],
+    "footprintXZ": null,
+    "osmSource": "https://tourism.pagbilao.gov.ph/Immovable.html",
+    "sourceUrls": [
+      "https://tourism.pagbilao.gov.ph/Immovable.html"
+    ],
+    "accuracyStatus": "ESTIMATED — Custom 3D model",
+    "confidence": "estimated",
+    "status": "modeled_custom",
+    "customModelId": "br_hist_calibuyboy",
+    "linkedBuildingId": null,
+    "historicalStatus": "spanish_era_1870s",
+    "enterable": false,
+    "barangay": "Antipolo",
+    "chunkKey": "-12_-4"
+  },
+  {
+    "id": "lm_iyakin_bridge",
+    "name": "Iyakin Bridge",
+    "category": "Bridge",
+    "description": "1870s Spanish-era adobe bridge in Sitio Pag-asa, Brgy. Bukal.",
+    "wgs": [
+      13.99855,
+      121.67484
+    ],
+    "utm": [
+      356882.7,
+      1547966.35
+    ],
+    "worldXZ": [
+      -5638.28,
+      -3202.81
+    ],
+    "footprintXZ": null,
+    "osmSource": "https://tourism.pagbilao.gov.ph/Immovable.html",
+    "sourceUrls": [
+      "https://tourism.pagbilao.gov.ph/Immovable.html"
+    ],
+    "accuracyStatus": "ESTIMATED — Custom 3D model",
+    "confidence": "estimated",
+    "status": "modeled_custom",
+    "customModelId": "br_hist_iyakin",
+    "linkedBuildingId": null,
+    "historicalStatus": "spanish_era_1870s",
+    "enterable": false,
+    "barangay": "Tukalan",
+    "chunkKey": "-12_-7"
+  },
+  {
+    "id": "lm_tulay_salak",
+    "name": "Tulay ng Salak",
+    "category": "Bridge",
+    "description": "American colonial concrete beam bridge (8.94 m × 2.29 m) in Brgy. Silangang Malicboy.",
+    "wgs": [
+      13.9819,
+      121.78343
+    ],
+    "utm": [
+      368602.6,
+      1546061.63
+    ],
+    "worldXZ": [
+      6081.62,
+      -1298.09
+    ],
+    "footprintXZ": null,
+    "osmSource": "https://tourism.pagbilao.gov.ph/Immovable.html",
+    "sourceUrls": [
+      "https://tourism.pagbilao.gov.ph/Immovable.html"
+    ],
+    "accuracyStatus": "ESTIMATED — Custom 3D model",
+    "confidence": "estimated",
+    "status": "modeled_custom",
+    "customModelId": "br_hist_salak",
+    "linkedBuildingId": null,
+    "historicalStatus": "american_era",
+    "enterable": false,
+    "barangay": "Silangan Malicboy",
+    "chunkKey": "12_-3"
+  },
+  {
+    "id": "osm_node_2855374145",
+    "name": "DLTB Co Bus Terminal - Pagbilao",
+    "category": "Transportation",
+    "description": "Transportation verified in OpenStreetMap (node/2855374145) on Maharlika Highway.",
+    "wgs": [
+      13.963839,
+      121.6582
+    ],
+    "utm": [
+      355063.56,
+      1544136.69
+    ],
+    "worldXZ": [
+      -7457.42,
+      626.85
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap node/2855374145",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/node/2855374145"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": null,
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Talipan",
+    "chunkKey": "-15_1"
+  },
+  {
+    "id": "osm_node_2855374146",
+    "name": "Bus Station",
+    "category": "Transportation",
+    "description": "Transportation verified in OpenStreetMap (node/2855374146) on Maharlika Highway.",
+    "wgs": [
+      13.976681,
+      121.695262
+    ],
+    "utm": [
+      359075.27,
+      1545534.94
+    ],
+    "worldXZ": [
+      -3445.71,
+      -771.4
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap node/2855374146",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/node/2855374146"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": null,
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Pinagbayanan",
+    "chunkKey": "-7_-2"
+  },
+  {
+    "id": "osm_node_2855374149",
+    "name": "Pagbilao Police Office",
+    "category": "Emergency",
+    "description": "Emergency verified in OpenStreetMap (node/2855374149) on Maharlika Highway.",
+    "wgs": [
+      13.960129,
+      121.653157
+    ],
+    "utm": [
+      354516.45,
+      1543729.39
+    ],
+    "worldXZ": [
+      -8004.53,
+      1034.15
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap node/2855374149",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/node/2855374149"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": null,
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Talipan",
+    "chunkKey": "-17_2"
+  },
+  {
+    "id": "osm_node_3645459881",
+    "name": "Maharlika Bible Baptist Church",
+    "category": "Church",
+    "description": "Church verified in OpenStreetMap (node/3645459881).",
+    "wgs": [
+      13.975981,
+      121.691106
+    ],
+    "utm": [
+      358625.96,
+      1545459.94
+    ],
+    "worldXZ": [
+      -3895.02,
+      -696.4
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap node/3645459881",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/node/3645459881"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": null,
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Ikirin",
+    "chunkKey": "-8_-2"
+  },
+  {
+    "id": "osm_node_4541086591",
+    "name": "Ang Dating Daan Coordinating Center",
+    "category": "Church",
+    "description": "Church verified in OpenStreetMap (node/4541086591).",
+    "wgs": [
+      13.97073,
+      121.682365
+    ],
+    "utm": [
+      357678.37,
+      1544884.35
+    ],
+    "worldXZ": [
+      -4842.61,
+      -120.81
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap node/4541086591",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/node/4541086591"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": null,
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Barangay 1 Castillo (Pob.)",
+    "chunkKey": "-10_-1"
+  },
+  {
+    "id": "osm_node_4789469486",
+    "name": "Kanluran Malicboy Barangay Hall",
+    "category": "Government",
+    "description": "Government verified in OpenStreetMap (node/4789469486).",
+    "wgs": [
+      13.969507,
+      121.768774
+    ],
+    "utm": [
+      367012.35,
+      1544698.93
+    ],
+    "worldXZ": [
+      4491.37,
+      64.61
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap node/4789469486",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/node/4789469486"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": null,
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Kanluran Malicboy",
+    "chunkKey": "8_0"
+  },
+  {
+    "id": "osm_node_4789469530",
+    "name": "Bantigue Barangay Hall",
+    "category": "Government",
+    "description": "Government verified in OpenStreetMap (node/4789469530).",
+    "wgs": [
+      13.938176,
+      121.694786
+    ],
+    "utm": [
+      359000.43,
+      1541275.77
+    ],
+    "worldXZ": [
+      -3520.55,
+      3487.77
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap node/4789469530",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/node/4789469530"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": null,
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Bantigue",
+    "chunkKey": "-8_6"
+  },
+  {
+    "id": "osm_node_4935256121",
+    "name": "Bigo Elementary School",
+    "category": "School",
+    "description": "School verified in OpenStreetMap (node/4935256121) · Operator: Pagbilao District of Quezon Schools Division, DepEd.",
+    "wgs": [
+      13.994809,
+      121.648947
+    ],
+    "utm": [
+      354083.43,
+      1547568.32
+    ],
+    "worldXZ": [
+      -8437.55,
+      -2804.78
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap node/4935256121",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/node/4935256121"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": null,
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Bigo",
+    "chunkKey": "-17_-6"
+  },
+  {
+    "id": "osm_node_5450658422",
+    "name": "Pagbilao Seventh-day Adventist Church",
+    "category": "Church",
+    "description": "Church verified in OpenStreetMap (node/5450658422).",
+    "wgs": [
+      13.970144,
+      121.681445
+    ],
+    "utm": [
+      357578.64,
+      1544820.1
+    ],
+    "worldXZ": [
+      -4942.34,
+      -56.56
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap node/5450658422",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/node/5450658422"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": null,
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Mapagong",
+    "chunkKey": "-10_-1"
+  },
+  {
+    "id": "osm_node_7171214970",
+    "name": "Polo South Elementary School",
+    "category": "School",
+    "description": "School verified in OpenStreetMap (node/7171214970) · Operator: Pagbilao District of Quezon Schools Division, DepEd.",
+    "wgs": [
+      13.909826,
+      121.755619
+    ],
+    "utm": [
+      365556.71,
+      1538104.5
+    ],
+    "worldXZ": [
+      3035.73,
+      6659.04
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap node/7171214970",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/node/7171214970"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": null,
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Ibabang Polo",
+    "chunkKey": "6_13"
+  },
+  {
+    "id": "osm_node_7353447135",
+    "name": "Bagumbungan Elementary School",
+    "category": "School",
+    "description": "School verified in OpenStreetMap (node/7353447135) · Operator: Pagbilao District of Quezon Schools Division, DepEd.",
+    "wgs": [
+      14.029979,
+      121.705491
+    ],
+    "utm": [
+      360212.57,
+      1551424.74
+    ],
+    "worldXZ": [
+      -2308.41,
+      -6661.2
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap node/7353447135",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/node/7353447135"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": null,
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Ilayang Bagumbungan",
+    "chunkKey": "-5_-14"
+  },
+  {
+    "id": "osm_node_8658936550",
+    "name": "Pagbilao Fire Station",
+    "category": "Emergency",
+    "description": "Emergency verified in OpenStreetMap (node/8658936550) on J. P. Rizal Street · Operator: Bureau of Fire Protection.",
+    "wgs": [
+      13.971659,
+      121.687268
+    ],
+    "utm": [
+      358208.66,
+      1544984.21
+    ],
+    "worldXZ": [
+      -4312.32,
+      -220.67
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap node/8658936550",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/node/8658936550"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": null,
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Barangay 5 Santa Catalina (Pob.)",
+    "chunkKey": "-9_-1"
+  },
+  {
+    "id": "osm_node_12774365718",
+    "name": "DLTBCo. Pagbilao Bus Terminal",
+    "category": "Transportation",
+    "description": "Transportation verified in OpenStreetMap (node/12774365718).",
+    "wgs": [
+      13.962994,
+      121.657199
+    ],
+    "utm": [
+      354954.83,
+      1544043.75
+    ],
+    "worldXZ": [
+      -7566.15,
+      719.79
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap node/12774365718",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/node/12774365718"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": null,
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Talipan",
+    "chunkKey": "-16_1"
+  },
+  {
+    "id": "osm_way_297229590",
+    "name": "Lokal ng Malicboy",
+    "category": "Church",
+    "description": "Church verified in OpenStreetMap (way/297229590).",
+    "wgs": [
+      13.980802,
+      121.788403
+    ],
+    "utm": [
+      369139.17,
+      1545937.46
+    ],
+    "worldXZ": [
+      6618.19,
+      -1173.92
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap way/297229590",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/297229590"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": "b_297229590",
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Silangan Malicboy",
+    "chunkKey": "13_-3"
+  },
+  {
+    "id": "osm_way_297229597",
+    "name": "Silangan Malicboy Barangay Hall",
+    "category": "Government",
+    "description": "Government verified in OpenStreetMap (way/297229597) on Maharlika Highway.",
+    "wgs": [
+      13.980136,
+      121.789596
+    ],
+    "utm": [
+      369267.7,
+      1545863.13
+    ],
+    "worldXZ": [
+      6746.72,
+      -1099.59
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap way/297229597",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/297229597"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": "b_297229597",
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Silangan Malicboy",
+    "chunkKey": "13_-3"
+  },
+  {
+    "id": "osm_way_552629643",
+    "name": "Pagbilao National High School",
+    "category": "School",
+    "description": "School verified in OpenStreetMap (way/552629643) · Operator: Pagbilao District.",
+    "wgs": [
+      13.967163,
+      121.68136
+    ],
+    "utm": [
+      357567.69,
+      1544490.37
+    ],
+    "worldXZ": [
+      -4953.29,
+      273.17
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap way/552629643",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/552629643"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": "b_552629643",
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Mapagong",
+    "chunkKey": "-10_0"
+  },
+  {
+    "id": "osm_way_682196772",
+    "name": "Saint Catherine of Alexandria",
+    "category": "Church",
+    "description": "Church verified in OpenStreetMap (way/682196772).",
+    "wgs": [
+      13.972343,
+      121.686491
+    ],
+    "utm": [
+      358125.14,
+      1545060.34
+    ],
+    "worldXZ": [
+      -4395.84,
+      -296.8
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap way/682196772",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/682196772"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": "b_682196772",
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Barangay 5 Santa Catalina (Pob.)",
+    "chunkKey": "-9_-1"
+  },
+  {
+    "id": "osm_way_786419864",
+    "name": "Polo North Elementary School",
+    "category": "School",
+    "description": "School verified in OpenStreetMap (way/786419864) · Operator: Pagbilao District of Quezon Schools Division, DepEd.",
+    "wgs": [
+      13.930378,
+      121.7759
+    ],
+    "utm": [
+      367759.79,
+      1540366.63
+    ],
+    "worldXZ": [
+      5238.81,
+      4396.91
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap way/786419864",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/786419864"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": "b_786419864",
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Ilayang Polo",
+    "chunkKey": "10_8"
+  },
+  {
+    "id": "osm_way_786420142",
+    "name": "Malicboy West Elementary School",
+    "category": "School",
+    "description": "School verified in OpenStreetMap (way/786420142) · Operator: Pagbilao District of Quezon Schools Division, DepEd.",
+    "wgs": [
+      13.968885,
+      121.769249
+    ],
+    "utm": [
+      367063.31,
+      1544629.88
+    ],
+    "worldXZ": [
+      4542.33,
+      133.66
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap way/786420142",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/786420142"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": "b_786420142",
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Kanluran Malicboy",
+    "chunkKey": "9_0"
+  },
+  {
+    "id": "osm_way_786443722",
+    "name": "Binahaan Elementary School",
+    "category": "School",
+    "description": "School verified in OpenStreetMap (way/786443722) · Operator: Pagbilao District, Quezon School Division, DepEd.",
+    "wgs": [
+      13.988452,
+      121.757333
+    ],
+    "utm": [
+      365787.33,
+      1546801.03
+    ],
+    "worldXZ": [
+      3266.35,
+      -2037.49
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap way/786443722",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/786443722"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": "b_786443722",
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Binahaan",
+    "chunkKey": "6_-5"
+  },
+  {
+    "id": "osm_way_786444007",
+    "name": "Silangang Malicboy National High School",
+    "category": "School",
+    "description": "School verified in OpenStreetMap (way/786444007) · Operator: Pagbilao District, Quezon School Division, DepEd.",
+    "wgs": [
+      13.982323,
+      121.791117
+    ],
+    "utm": [
+      369433.22,
+      1546104.15
+    ],
+    "worldXZ": [
+      6912.24,
+      -1340.61
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap way/786444007",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/786444007"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": "b_786444007",
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Silangan Malicboy",
+    "chunkKey": "13_-3"
+  },
+  {
+    "id": "osm_way_786444008",
+    "name": "Malicboy East Elementary School",
+    "category": "School",
+    "description": "School verified in OpenStreetMap (way/786444008) on Maharlika Highway · Operator: Pagbilao District, Quezon School Division, DepEd.",
+    "wgs": [
+      13.979608,
+      121.791645
+    ],
+    "utm": [
+      369488.72,
+      1545803.58
+    ],
+    "worldXZ": [
+      6967.74,
+      -1040.04
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap way/786444008",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/786444008"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": "b_786444008",
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Silangan Malicboy",
+    "chunkKey": "13_-3"
+  },
+  {
+    "id": "osm_way_786444131",
+    "name": "Quezon National Agricultural School",
+    "category": "School",
+    "description": "School verified in OpenStreetMap (way/786444131) · Operator: Technical Education and Skills Development Authority.",
+    "wgs": [
+      13.981541,
+      121.798085
+    ],
+    "utm": [
+      370185.45,
+      1546013.8
+    ],
+    "worldXZ": [
+      7664.47,
+      -1250.26
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap way/786444131",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/786444131"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": "b_786444131",
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Silangan Malicboy",
+    "chunkKey": "15_-3"
+  },
+  {
+    "id": "osm_way_786444253",
+    "name": "Palsabangon Elementary School",
+    "category": "School",
+    "description": "School verified in OpenStreetMap (way/786444253) on Maharlika Highway · Operator: Pagbilao District, Quezon School Division, DepEd.",
+    "wgs": [
+      13.98882,
+      121.735929
+    ],
+    "utm": [
+      363475.59,
+      1546853.93
+    ],
+    "worldXZ": [
+      954.61,
+      -2090.39
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap way/786444253",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/786444253"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": "b_786444253",
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Ibabang Palsabangon",
+    "chunkKey": "1_-5"
+  },
+  {
+    "id": "osm_way_786444630",
+    "name": "Parang Pinagbayanan Elementary School",
+    "category": "School",
+    "description": "School verified in OpenStreetMap (way/786444630) on Martinez Street · Operator: Pagbilao District of Quezon Schools Division, DepEd.",
+    "wgs": [
+      13.971498,
+      121.691242
+    ],
+    "utm": [
+      358637.85,
+      1544964.03
+    ],
+    "worldXZ": [
+      -3883.13,
+      -200.49
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap way/786444630",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/786444630"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": "b_786444630",
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Barangay 4 Parang (Pob.)",
+    "chunkKey": "-8_-1"
+  },
+  {
+    "id": "osm_way_786444761",
+    "name": "Bantigue Elementary School",
+    "category": "School",
+    "description": "School verified in OpenStreetMap (way/786444761) · Operator: Pagbilao District of Quezon Schools Division, DepEd.",
+    "wgs": [
+      13.94314,
+      121.690377
+    ],
+    "utm": [
+      358527.15,
+      1541827.55
+    ],
+    "worldXZ": [
+      -3993.83,
+      2935.99
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap way/786444761",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/786444761"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": "b_786444761",
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Bantigue",
+    "chunkKey": "-8_5"
+  },
+  {
+    "id": "osm_way_845251058",
+    "name": "Kingdom Hall of Jehovah's Witnesses",
+    "category": "Church",
+    "description": "Church verified in OpenStreetMap (way/845251058).",
+    "wgs": [
+      13.986889,
+      121.723455
+    ],
+    "utm": [
+      362126.93,
+      1546647.52
+    ],
+    "worldXZ": [
+      -394.05,
+      -1883.98
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap way/845251058",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/845251058"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": "b_845251058",
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Ibabang Palsabangon",
+    "chunkKey": "-1_-4"
+  },
+  {
+    "id": "osm_way_845251061",
+    "name": "The Church of Jesus Christ of Latter-day Saints",
+    "category": "Church",
+    "description": "Church verified in OpenStreetMap (way/845251061) on Maharlika Highway.",
+    "wgs": [
+      13.970187,
+      121.678222
+    ],
+    "utm": [
+      357230.47,
+      1544826.73
+    ],
+    "worldXZ": [
+      -5290.51,
+      -63.19
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap way/845251061",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/845251061"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": "b_845251061",
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Mapagong",
+    "chunkKey": "-11_-1"
+  },
+  {
+    "id": "osm_way_865281919",
+    "name": "Jane County Hospital",
+    "category": "Health",
+    "description": "Health verified in OpenStreetMap (way/865281919).",
+    "wgs": [
+      13.970793,
+      121.682535
+    ],
+    "utm": [
+      357696.86,
+      1544891.22
+    ],
+    "worldXZ": [
+      -4824.12,
+      -127.68
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap way/865281919",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/865281919"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": "b_865281919",
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Barangay 1 Castillo (Pob.)",
+    "chunkKey": "-10_-1"
+  },
+  {
+    "id": "osm_way_866058831",
+    "name": "Pagbilao Grande Island National High School",
+    "category": "School",
+    "description": "School verified in OpenStreetMap (way/866058831) · Operator: Pagbilao District of Quezon Schools Division, DepEd.",
+    "wgs": [
+      13.916053,
+      121.764654
+    ],
+    "utm": [
+      366536.52,
+      1538788.26
+    ],
+    "worldXZ": [
+      4015.54,
+      5975.28
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap way/866058831",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/866058831"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": "b_866058831",
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Ibabang Polo",
+    "chunkKey": "8_11"
+  },
+  {
+    "id": "osm_way_903639763",
+    "name": "Lokal ng Pagbilao, Iglesia ni Cristo",
+    "category": "Church",
+    "description": "Church verified in OpenStreetMap (way/903639763) on Maharlika Highway · Operator: Iglesia ni Cristo.",
+    "wgs": [
+      13.970152,
+      121.679039
+    ],
+    "utm": [
+      357318.78,
+      1544822.44
+    ],
+    "worldXZ": [
+      -5202.2,
+      -58.9
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap way/903639763",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/903639763"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": "b_903639763",
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Mapagong",
+    "chunkKey": "-11_-1"
+  },
+  {
+    "id": "osm_way_910034071",
+    "name": "Pagbilao Municipal Hall",
+    "category": "Government",
+    "description": "Government verified in OpenStreetMap (way/910034071) on J. P. Rizal Street.",
+    "wgs": [
+      13.971214,
+      121.686607
+    ],
+    "utm": [
+      358137.02,
+      1544935.32
+    ],
+    "worldXZ": [
+      -4383.96,
+      -171.78
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap way/910034071",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/910034071"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": "b_910034071",
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Barangay 5 Santa Catalina (Pob.)",
+    "chunkKey": "-9_-1"
+  },
+  {
+    "id": "osm_way_973551741",
+    "name": "Talipapa ng Barangay",
+    "category": "Market",
+    "description": "Market verified in OpenStreetMap (way/973551741) on Maharlika Highway.",
+    "wgs": [
+      13.979738,
+      121.792032
+    ],
+    "utm": [
+      369530.62,
+      1545817.71
+    ],
+    "worldXZ": [
+      7009.64,
+      -1054.17
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap way/973551741",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/973551741"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": "b_973551741",
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Silangan Malicboy",
+    "chunkKey": "14_-3"
+  },
+  {
+    "id": "osm_way_983605416",
+    "name": "Lokal ng Palsabangon",
+    "category": "Church",
+    "description": "Church verified in OpenStreetMap (way/983605416).",
+    "wgs": [
+      13.987038,
+      121.722324
+    ],
+    "utm": [
+      362004.83,
+      1546664.72
+    ],
+    "worldXZ": [
+      -516.15,
+      -1901.18
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap way/983605416",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/983605416"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": "b_983605416",
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Ibabang Palsabangon",
+    "chunkKey": "-2_-4"
+  },
+  {
+    "id": "osm_way_983605419",
+    "name": "Ibabang Palsabangon Barangay Hall",
+    "category": "Government",
+    "description": "Government verified in OpenStreetMap (way/983605419) on Maharlika Highway.",
+    "wgs": [
+      13.987953,
+      121.730921
+    ],
+    "utm": [
+      362934.03,
+      1546760.93
+    ],
+    "worldXZ": [
+      413.05,
+      -1997.39
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap way/983605419",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/983605419"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": "b_983605419",
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Ibabang Palsabangon",
+    "chunkKey": "0_-4"
+  },
+  {
+    "id": "osm_way_983605459",
+    "name": "Binahaan Barangay Hall",
+    "category": "Government",
+    "description": "Government verified in OpenStreetMap (way/983605459).",
+    "wgs": [
+      13.98856,
+      121.759338
+    ],
+    "utm": [
+      366004.04,
+      1546811.88
+    ],
+    "worldXZ": [
+      3483.06,
+      -2048.34
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap way/983605459",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/983605459"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": "b_983605459",
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Binahaan",
+    "chunkKey": "6_-5"
+  },
+  {
+    "id": "osm_way_993045366",
+    "name": "St. Joseph Chapel",
+    "category": "Church",
+    "description": "Church verified in OpenStreetMap (way/993045366).",
+    "wgs": [
+      13.968152,
+      121.679845
+    ],
+    "utm": [
+      357404.58,
+      1544600.68
+    ],
+    "worldXZ": [
+      -5116.4,
+      162.86
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap way/993045366",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/993045366"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": "b_993045366",
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Mapagong",
+    "chunkKey": "-11_0"
+  },
+  {
+    "id": "osm_way_1026765188",
+    "name": "Bahay Pamahalaan ng Barangay Tambak",
+    "category": "Government",
+    "description": "Government verified in OpenStreetMap (way/1026765188) on Gomez Street.",
+    "wgs": [
+      13.972791,
+      121.688474
+    ],
+    "utm": [
+      358339.66,
+      1545108.68
+    ],
+    "worldXZ": [
+      -4181.32,
+      -345.14
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap way/1026765188",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/1026765188"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": "b_1026765188",
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Barangay 6 Tambak (Pob.)",
+    "chunkKey": "-9_-1"
+  },
+  {
+    "id": "osm_way_1026765288",
+    "name": "Bahay Pamahalaan ng Barangay Santa Catalina",
+    "category": "Government",
+    "description": "Government verified in OpenStreetMap (way/1026765288) on General Lucban Street.",
+    "wgs": [
+      13.972235,
+      121.686841
+    ],
+    "utm": [
+      358162.85,
+      1545048.12
+    ],
+    "worldXZ": [
+      -4358.13,
+      -284.58
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap way/1026765288",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/1026765288"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": "b_1026765288",
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Barangay 5 Santa Catalina (Pob.)",
+    "chunkKey": "-9_-1"
+  },
+  {
+    "id": "osm_way_1245969556",
+    "name": "Mapagong-Alupaye Elementary School",
+    "category": "School",
+    "description": "School verified in OpenStreetMap (way/1245969556) · Operator: Pagbilao District of Quezon Schools Division, DepEd.",
+    "wgs": [
+      13.950779,
+      121.682844
+    ],
+    "utm": [
+      357717.95,
+      1542677.06
+    ],
+    "worldXZ": [
+      -4803.03,
+      2086.48
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap way/1245969556",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/1245969556"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": "b_1245969556",
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Mapagong",
+    "chunkKey": "-10_4"
+  },
+  {
+    "id": "osm_way_1427025972",
+    "name": "Bahay Pamahalaan ng Barangay Ikirin",
+    "category": "Government",
+    "description": "Government verified in OpenStreetMap (way/1427025972).",
+    "wgs": [
+      13.97579,
+      121.690435
+    ],
+    "utm": [
+      358553.33,
+      1545439.27
+    ],
+    "worldXZ": [
+      -3967.65,
+      -675.73
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap way/1427025972",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/1427025972"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": "b_1427025972",
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Ikirin",
+    "chunkKey": "-8_-2"
+  },
+  {
+    "id": "osm_way_1427029213",
+    "name": "Bahay Pamahalaan ng Barangay Mayhay",
+    "category": "Government",
+    "description": "Government verified in OpenStreetMap (way/1427029213) on T. Alvarez Street.",
+    "wgs": [
+      13.973359,
+      121.683473
+    ],
+    "utm": [
+      357799.7,
+      1545174.51
+    ],
+    "worldXZ": [
+      -4721.28,
+      -410.97
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap way/1427029213",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/1427029213"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": "b_1427029213",
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Mayhay",
+    "chunkKey": "-10_-1"
+  },
+  {
+    "id": "osm_way_1427032229",
+    "name": "Bukal Elementary School",
+    "category": "School",
+    "description": "School verified in OpenStreetMap (way/1427032229) on Lirio Street · Operator: Pagbilao District of Quezon Schools Division, DepEd.",
+    "wgs": [
+      13.971861,
+      121.680008
+    ],
+    "utm": [
+      357424.52,
+      1545010.9
+    ],
+    "worldXZ": [
+      -5096.46,
+      -247.36
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap way/1427032229",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/1427032229"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": "b_1427032229",
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Bukal",
+    "chunkKey": "-11_-1"
+  },
+  {
+    "id": "osm_way_1427032236",
+    "name": "Bahay Pamahalaan ng Barangay Bukal",
+    "category": "Government",
+    "description": "Government verified in OpenStreetMap (way/1427032236).",
+    "wgs": [
+      13.972721,
+      121.680626
+    ],
+    "utm": [
+      357491.74,
+      1545105.59
+    ],
+    "worldXZ": [
+      -5029.24,
+      -342.05
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap way/1427032236",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/1427032236"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": "b_1427032236",
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Bukal",
+    "chunkKey": "-11_-1"
+  },
+  {
+    "id": "osm_way_29784515",
+    "name": "Municipio",
+    "category": "Landmark",
+    "description": "Landmark verified in OpenStreetMap (way/29784515) · Operator: Municipal Government of Pagbilao, Quezon.",
+    "wgs": [
+      13.971262,
+      121.686542
+    ],
+    "utm": [
+      358130,
+      1544940.65
+    ],
+    "worldXZ": [
+      -4390.98,
+      -177.11
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap way/29784515",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/29784515"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": "b_29784515",
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Barangay 5 Santa Catalina (Pob.)",
+    "chunkKey": "-9_-1"
+  },
+  {
+    "id": "osm_way_397942151",
+    "name": "Pagbilao Power Plant",
+    "category": "Industrial",
+    "description": "Industrial verified in OpenStreetMap (way/397942151) · Operator: TEAM Energy.",
+    "wgs": [
+      13.895137,
+      121.74586
+    ],
+    "utm": [
+      364493.62,
+      1536485.27
+    ],
+    "worldXZ": [
+      1972.64,
+      8278.27
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap way/397942151",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/397942151"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": "b_397942151",
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Ibabang Polo",
+    "chunkKey": "3_16"
+  },
+  {
+    "id": "osm_way_675406660",
+    "name": "Peninsula Park",
+    "category": "Park",
+    "description": "Park verified in OpenStreetMap (way/675406660).",
+    "wgs": [
+      13.970892,
+      121.667256
+    ],
+    "utm": [
+      356046.31,
+      1544911.41
+    ],
+    "worldXZ": [
+      -6474.67,
+      -147.87
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap way/675406660",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/675406660"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": "b_675406660",
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Bukal",
+    "chunkKey": "-13_-1"
+  },
+  {
+    "id": "osm_way_845251063",
+    "name": "Iglesia ni Cristo - Lokal ng Pagbilao",
+    "category": "Landmark",
+    "description": "Landmark verified in OpenStreetMap (way/845251063).",
+    "wgs": [
+      13.970263,
+      121.679065
+    ],
+    "utm": [
+      357321.68,
+      1544834.7
+    ],
+    "worldXZ": [
+      -5199.3,
+      -71.16
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap way/845251063",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/845251063"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": "b_845251063",
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Mapagong",
+    "chunkKey": "-11_-1"
+  },
+  {
+    "id": "osm_way_1427029588",
+    "name": "Cockpit Arena",
+    "category": "Landmark",
+    "description": "Landmark verified in OpenStreetMap (way/1427029588) on Tayabas-Pagbilao Road.",
+    "wgs": [
+      13.973816,
+      121.678883
+    ],
+    "utm": [
+      357304.13,
+      1545227.83
+    ],
+    "worldXZ": [
+      -5216.85,
+      -464.29
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap way/1427029588",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/1427029588"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": "b_1427029588",
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Bukal",
+    "chunkKey": "-11_-1"
+  },
+  {
+    "id": "osm_node_4336493992",
+    "name": "Bagong Tulay",
+    "category": "Landmark",
+    "description": "Landmark verified in OpenStreetMap (node/4336493992).",
+    "wgs": [
+      13.966907,
+      121.666109
+    ],
+    "utm": [
+      355919.85,
+      1544471.24
+    ],
+    "worldXZ": [
+      -6601.13,
+      292.3
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap node/4336493992",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/node/4336493992"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": null,
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Mapagong",
+    "chunkKey": "-14_0"
+  },
+  {
+    "id": "osm_node_9536052417",
+    "name": "View point",
+    "category": "Landmark",
+    "description": "Landmark verified in OpenStreetMap (node/9536052417).",
+    "wgs": [
+      13.986541,
+      121.812561
+    ],
+    "utm": [
+      371751.95,
+      1546559.05
+    ],
+    "worldXZ": [
+      9230.97,
+      -1795.51
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap node/9536052417",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/node/9536052417"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": null,
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Silangan Malicboy",
+    "chunkKey": "18_-4"
+  },
+  {
+    "id": "osm_way_149725346",
+    "name": "Lucena Diversion Road",
+    "category": "Landmark",
+    "description": "Landmark verified in OpenStreetMap (way/149725346).",
+    "wgs": [
+      13.959258,
+      121.650701
+    ],
+    "utm": [
+      354250.52,
+      1543634.52
+    ],
+    "worldXZ": [
+      -8270.46,
+      1129.02
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap way/149725346",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/149725346"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": "b_149725346",
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Alupaye",
+    "chunkKey": "-17_2"
+  },
+  {
+    "id": "osm_way_150619171",
+    "name": "Maharlika Highway",
+    "category": "Landmark",
+    "description": "Landmark verified in OpenStreetMap (way/150619171).",
+    "wgs": [
+      13.974358,
+      121.691046
+    ],
+    "utm": [
+      358618.49,
+      1545280.45
+    ],
+    "worldXZ": [
+      -3902.49,
+      -516.91
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap way/150619171",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/150619171"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": "b_150619171",
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Barangay 6 Tambak (Pob.)",
+    "chunkKey": "-8_-2"
+  },
+  {
+    "id": "osm_way_157966508",
+    "name": "Gomez Street",
+    "category": "Landmark",
+    "description": "Landmark verified in OpenStreetMap (way/157966508).",
+    "wgs": [
+      13.974291,
+      121.688273
+    ],
+    "utm": [
+      358318.82,
+      1545274.72
+    ],
+    "worldXZ": [
+      -4202.16,
+      -511.18
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap way/157966508",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/157966508"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": "b_157966508",
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Mayhay",
+    "chunkKey": "-9_-2"
+  },
+  {
+    "id": "osm_way_228098212",
+    "name": "Route 610",
+    "category": "Landmark",
+    "description": "Landmark verified in OpenStreetMap (way/228098212).",
+    "wgs": [
+      13.979047,
+      121.801155
+    ],
+    "utm": [
+      370515.62,
+      1545736.25
+    ],
+    "worldXZ": [
+      7994.64,
+      -972.71
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap way/228098212",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/228098212"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": "b_228098212",
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Silangan Malicboy",
+    "chunkKey": "15_-2"
+  },
+  {
+    "id": "osm_way_243022431",
+    "name": "PNR South Main Line",
+    "category": "Transportation",
+    "description": "Transportation verified in OpenStreetMap (way/243022431) · Operator: Philippine National Railways.",
+    "wgs": [
+      13.970238,
+      121.691315
+    ],
+    "utm": [
+      358644.99,
+      1544824.59
+    ],
+    "worldXZ": [
+      -3875.99,
+      -61.05
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap way/243022431",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/243022431"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": "b_243022431",
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Pinagbayanan",
+    "chunkKey": "-8_-1"
+  },
+  {
+    "id": "osm_way_572807551",
+    "name": "Old Zigzag Road",
+    "category": "Landmark",
+    "description": "Landmark verified in OpenStreetMap (way/572807551).",
+    "wgs": [
+      13.981753,
+      121.804719
+    ],
+    "utm": [
+      370902.2,
+      1546033.64
+    ],
+    "worldXZ": [
+      8381.22,
+      -1270.1
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap way/572807551",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/572807551"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": "b_572807551",
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Silangan Malicboy",
+    "chunkKey": "16_-3"
+  },
+  {
+    "id": "osm_way_750272923",
+    "name": "Lucena-Diversion Talao-Talao Port Road",
+    "category": "Landmark",
+    "description": "Landmark verified in OpenStreetMap (way/750272923).",
+    "wgs": [
+      13.955735,
+      121.651918
+    ],
+    "utm": [
+      354379.8,
+      1543243.98
+    ],
+    "worldXZ": [
+      -8141.18,
+      1519.56
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap way/750272923",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/750272923"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": "b_750272923",
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Alupaye",
+    "chunkKey": "-17_3"
+  },
+  {
+    "id": "osm_way_885801394",
+    "name": "Pagbilao Padre Burgos Road",
+    "category": "Landmark",
+    "description": "Landmark verified in OpenStreetMap (way/885801394).",
+    "wgs": [
+      13.978565,
+      121.801239
+    ],
+    "utm": [
+      370524.48,
+      1545682.96
+    ],
+    "worldXZ": [
+      8003.5,
+      -919.42
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap way/885801394",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/885801394"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": "b_885801394",
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Silangan Malicboy",
+    "chunkKey": "16_-2"
+  },
+  {
+    "id": "osm_way_902151368",
+    "name": "T. Alvarez Street",
+    "category": "Landmark",
+    "description": "Landmark verified in OpenStreetMap (way/902151368).",
+    "wgs": [
+      13.973281,
+      121.683628
+    ],
+    "utm": [
+      357816.4,
+      1545165.77
+    ],
+    "worldXZ": [
+      -4704.58,
+      -402.23
+    ],
+    "footprintXZ": null,
+    "osmSource": "OpenStreetMap way/902151368",
+    "sourceUrls": [
+      "https://www.openstreetmap.org/way/902151368"
+    ],
+    "accuracyStatus": "VERIFIED — OpenStreetMap location",
+    "confidence": "verified",
+    "status": "modeled_osm",
+    "customModelId": null,
+    "linkedBuildingId": "b_902151368",
+    "historicalStatus": "active",
+    "enterable": false,
+    "barangay": "Mayhay",
+    "chunkKey": "-10_-1"
+  }
+]

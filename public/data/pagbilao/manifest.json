@@ -1,0 +1,43 @@
+{
+  "phase": "003 — Complete Building Reconstruction, Landmark Modeling & Road Network Accuracy",
+  "municipality": "Pagbilao, Quezon, Philippines",
+  "crs": "EPSG:32651 (WGS 84 / UTM Zone 51N)",
+  "scale": "1 Three.js unit = 1 real-world meter",
+  "chunkSizeM": 500,
+  "activeChunkCount": 147,
+  "counts": {
+    "buildings": 2483,
+    "buildingsByCategory": {
+      "unknown": 2205,
+      "industrial": 7,
+      "church": 8,
+      "government": 10,
+      "school": 36,
+      "commercial": 3,
+      "store": 4,
+      "residential": 205,
+      "chapel": 2,
+      "health": 2,
+      "market": 1
+    },
+    "buildingsWithOsmHeight": 0,
+    "buildingsUnknown": 2205,
+    "landmarks": 81,
+    "customLandmarks": 18,
+    "roads": 819,
+    "roadsWithOsmWidth": 159,
+    "intersections": 710,
+    "bridges": 42,
+    "railways": 23
+  },
+  "spawn": {
+    "worldXZ": [
+      -4379.15,
+      -208.94
+    ],
+    "barangay": "Barangay 5 Santa Catalina (Pob.)",
+    "nearLandmark": "Pagbilao Municipal Building & St. Catherine of Alexandria Parish"
+  },
+  "attribution": "OpenStreetMap contributors (ODbL), LGU Pagbilao Tourism Portal, PSA Barangay Boundaries, Copernicus DEM GLO-30",
+  "generatedAt": "2026-12-25T05:06:42.672Z"
+}
